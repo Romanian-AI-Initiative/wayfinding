@@ -1,0 +1,153 @@
+# G5 Platform, security, applications
+
+> [!NOTE]
+> Roles on this page are not an official appointment: self-determined, a proposal for further review, temporary, and to be clarified later based on contribution.
+
+[All groups](README.md) · [Status](#status) · [Deliverables](#deliverables) · [Open questions](#open-questions) · [Options](#options-on-the-table) · [Resources](#resources) · [Where to talk](#where-to-talk) · **[How to help now](#how-to-help-now)**
+
+This group looks after the shared tools (GitHub, access), security, and the first demos and applications. In the framework it is **G5**.
+
+**Numbering note:** the roles sheet has no department with the same shape as G5. G5 maps mostly to department **06 Inference & AI Applications**, plus the security role in **07 Governance, Legal & Security**. They don't match: no role or department in the sheet names GitHub or repository access, and 06 also holds work such as Physical AI and inference that the framework's G5 does not name. In one chat question, department 06 was called "G6"; in the framework, G6 is a different group (language, licences, AI Act).
+
+**New here?** [How to help now](#how-to-help-now) · [Where to talk](#where-to-talk)
+
+Draft, as of 28.12.2026 (evening). Everything here is provisional. RAI is in formation. Sources are in brackets.
+
+## Status
+
+- **People:** department 06 lists about 10 people, none marked "confirmed" in the draft sheet (roles sheet, 28.12 evening) <!-- departamente tsv 06 -->
+- **Coordinator:** A candidacy announced (for department 06, and for the demonstrator), nobody appointed; the draft sheet lists it as the department's self-proposed lead (roles sheet, 28.12 evening; chat, 28.12) <!-- alocari tsv; Q152 T93 AS352 -->
+- **Proposed coordinator:** the roles document of 27.12 also proposed a G5 coordinator. A draft proposal; nobody is appointed. (roles document, 27.12) <!-- P34 -->
+- **Interim coordinators per group:** the organizer proposed choosing them on 29.12. A later agenda proposal lists this for 4 Jan. Both are proposals. (chat, 28.12) <!-- P147 T116 T147 -->
+- **Roles open:** inference engineer; security specialist. Other roles have at least one name, mostly still "proposed" (all self-claimed drafts). "Seats needed" is 1 everywhere as a placeholder. (roles sheet, 28.12 evening) <!-- roluri tsv; ghid tsv -->
+- **Who decides (proposed):** in the roles document, G5 answers for and carries out decisions on access, security and repositories. State: proposed; its decision table as a whole is contested. (roles document, 27.12) <!-- R37 P158 AS192 -->
+
+## Deliverables
+
+**Sprint 01, by Monday 4 January 2027**
+
+- Software infrastructure and a first demonstrator. State: set by the organizer, 28.12 (not voted). (chat, 28.12) <!-- P122 Q148 T93 AS242 -->
+- Demonstrator, as proposed by a member: a web interface, connections to existing models, the same question answered side by side, results saved for the evaluation group (G4), technical docs. A member offered to coordinate it. State: in the sprint plan; details and coordination not confirmed by the group. (chat, 28.12) <!-- P117 Q152 AS245 -->
+- A first chat-app prototype by 4 January, planned by a member, who said any direction stays a proposal until it is discussed together. State: planned; who owns it is not settled. (chat, 28.12) <!-- T152 Q194 -->
+
+**Later**
+
+- By 15 January: GitHub working. State: outdated as a calendar (the organizer's accelerated calendar of 28.12 replaced the roles document's January-February plan). (roles document, 27.12; chat, 28.12) <!-- AS285 P164 -->
+- By 31 January: a GitHub organisation, access rules, automated checks, and one pilot application proposed. State: proposed. (roles document, 27.12) <!-- AS288 T104 -->
+
+These dates come from the roles document of 27.12. Its January-February plan, including GitHub working by 15 January, is outdated as a calendar since the organizer's accelerated calendar of 28.12; that calendar sets no date for the 31 January deliverables. See [decisions, item 14](../decisions.md#14-pace-and-calendar). <!-- P164 AS288 -->
+
+## Open questions
+
+Open or partly answered first.
+
+- **Open.** Should evaluation, verification and monitoring be built in from the start of development, for regulated industries, as a direction? (chat, 28.12) <!-- Q183 -->
+- **Open.** Can locally run models help with moderation and technical questions? (chat, 28.12) <!-- Q221 -->
+- **Partly.** Does the chat app, including model integration, belong to department 06, or does another team own it? One reply welcomed the work; ownership was not settled. (chat, 28.12) <!-- Q194 -->
+- **Partly.** Should work start in one of the spaces already set up? The question did not make clear which. A member answered that nothing is decided and everything is still a proposal, with the 4 January call meant to bring clarity. (chat, 28.12) <!-- Q192 Q193 -->
+- **Partly.** Who creates and runs each group's channels? The Discord by working group now has a forum per group. Its creator said they have taken on Discord (self-claimed, not an appointment). For G5, the demonstrator's proposer said on the morning of 28.12, before that Discord existed, that he would organise the G5 channel. For the other groups, who runs each channel is not named. (chat, 28.12) <!-- Q153 Q154 T98 T100 P127 T147 -->
+- **Partly.** Should a member's own repository (collected discussion and open decisions) move under an organisation? On 28.12 its owner said he would move it under an organisation later. (chat, 28.12) <!-- Q160 T103 P129 R116 T142 -->
+- **Partly.** Which language for documents? See options below. (chat, 28.12) <!-- Q174 T110 -->
+- **Partly.** Should committee discussions be visible to everyone? (chat, 28.12) <!-- Q187 -->
+- Answered: where are the G5, infrastructure and apps groups? The organizer pointed to the Discord by working group (chat, 28.12). <!-- Q214 -->
+- Answered: which is the main Discord channel? A member named the general channel of the Discord by working group (chat, 28.12). <!-- Q223 -->
+- Answered: can the demonstrator be independent of the model? Yes, per the replies: an open multilingual model or an existing Romanian one can be the reference. (chat, 28.12) <!-- Q145 -->
+- Answered: is the community bot run locally? Yes, per the member who connected it. (chat, 28.12) <!-- Q198 -->
+- **Answered.** Who sets up the Hugging Face space? A member took it on and said access would follow; a diagram posted on 28.12 showed a Hugging Face organisation. No link has been posted in the main group, and whether it becomes the community's space is not settled ([where](../where.md#a-space-for-the-group)) (chat, 28.12). <!-- Q184 T142 -->
+
+## Options on the table
+
+### Where to work together
+
+- Working spaces open to all from the start, with no closed parallel groups. State: supported. (chat, 28.12) <!-- P134 -->
+- **A Discord open to all as the working place (proposal).** State: backed by the organizer; still on the 4 January agenda. For: channels per group, voice, free plan. Against: one more app. (chat, 28.12) <!-- P52 P126 T112 T119 Q155 AS248 AS111 -->
+- **Alternatives raised:** WhatsApp groups (for: everyone is there; against: no threads, messages get lost), Slack (for: tracks tasks, free to start; against: history limits on the free plan), Zulip, Mattermost or Matrix (little or no discussion). State: mostly overtaken by a Discord open to all; some still prefer WhatsApp groups as simpler. (chat, 27 to 28.12) <!-- P48 P50 P51 P53 T44 Q56 Q156 Q173 AS109 AS110 AS112 AS247 AS256 -->
+- **A channel everyone can read but only the committee writes in.** (chat, 28.12) <!-- P179 -->
+- **One Discord with all members**, not servers per group. State: asked by a member; a member agreed (chat, 28.12). <!-- P187 -->
+- A member: parallel efforts are normal without central control; competing efforts can be compared and the strongest kept. State: contested (others: one core effort). (chat, 28.12) <!-- AS322 -->
+
+### Ways of working on GitHub
+
+- [`Romanian-AI-Initiative`](https://github.com/Romanian-AI-Initiative): created 28.12, 13:39 and announced 28.12, 14:41 (Romania time). Described by its creator as RAI's organisation (initiative in formation), a collaborative space open to all: add yourself, then create repositories. Public description: Romanian AI Initiative, in formation. It holds a [`contributors`](https://github.com/Romanian-AI-Initiative/contributors) repository (one file per person, added by pull request). State: in use; not chosen by the group. (chat, 28.12) <!-- T120 T141 R154 R155 P176 -->
+- Keep technical proposals, discussions and decisions public on GitHub. State: supported. (committee document; chat, 27.12) <!-- P77 AS270 -->
+- A merge needs an independent review; refusals are explained in public. State: supported. (chat, 27.12) <!-- P81 -->
+- A transparent register of decisions. State: proposed by the organizer and supported; nobody has started it yet. (chat, 28.12) <!-- P153 T121 -->
+- Use issues and projects for tasks and progress. State: supported. The organizer's framework asks for a single GitHub organisation (it calls it 'official'). (chat, 28.12) <!-- P128 -->
+- Agree responsibilities and acceptance criteria for each deliverable. State: no reaction. (chat, 28.12) <!-- P125 -->
+- 1 or 2 people look after internal infrastructure (Discord, GitHub, Hugging Face). State: proposed for 4 January. (chat, 28.12) <!-- P181 T147 -->
+- Already in use in the `contributors` repository of `Romanian-AI-Initiative`: a pull request that changes only your own file merges itself; other changes get a review; an `AGENTS.md` file gives coding agents the context. Written by its creator, not voted. (GitHub, 28.12) <!-- A18 R155 -->
+- Three interim maintainers with merge rights. State: outdated (a self-formed interim committee list, not elected, came instead). (chat, 27.12) <!-- P79 T65 -->
+
+### Demo and applications
+
+- A model-independent test app with real Romanian scenarios. State: supported. For: shows how a model behaves and where to improve; needs no model of our own yet. Against: nothing said. (chat, 28.12) <!-- P117 AS238 AS239 -->
+- Aim at a real, useful use case. State: supported; none chosen. (chat, 27.12) <!-- P15 AS37 -->
+- Ideas for what to build: speech-to-text that also understands context; traceable, auditable answers for regulated fields; a brainstorm on what works badly in the country (bureaucracy, audits, health). State: ideas, little or no reaction. (chat, 28.12) <!-- Q181 AS319 P172 P185 -->
+
+### Community helper bot
+
+- A member connected a bot running Mistral 5 Flash on local hardware to Discord, available to all. State: running, per that member. (chat, 28.12) <!-- T158 R165 Q198 -->
+- Moving new-arrival messages to another channel on the Discord by working group was asked for. State: in progress. (chat, 28.12) <!-- T187 -->
+
+### Documentation language
+
+- Romanian for coordination and decisions, English for technical docs and APIs. State: contested. (chat, 28.12) <!-- P138 -->
+- Everything bilingual. State: no reaction. (chat, 28.12) <!-- P141 AS259 -->
+- The `contributors` repository is in English. (GitHub, 28.12) <!-- A13 -->
+
+## Assumptions to check
+
+Members' claims or guesses, not checked by us.
+
+- A simple demonstrator will show where a model needs to improve. State: supported. (chat, 28.12) <!-- AS238 -->
+- The demonstrator needs no model of our own to start. State: supported. (chat, 28.12) <!-- AS239 -->
+- A working first version can be ready by 4 January. State: unchallenged target. (chat, 28.12) <!-- AS245 -->
+- Speech-to-text alone is a small market, since open models already know Romanian. State: unchallenged. (chat, 28.12) <!-- AS319 -->
+- Duplicated spaces will sort themselves out. State: contested. (chat, 28.12) <!-- AS322 -->
+- The security and inference roles are still uncovered. State: contested: the organizer's dashboard says unfilled, the compiled member list says covered. (organizer's dashboard, 28.12; member list, 27.12) <!-- AS314 -->
+
+## Known problems
+
+- Parallel spaces split the work (extra repositories). State: recurring. (chat, 27 to 28.12) <!-- PR26 P131 -->
+- A member joked that the number of organisations and spaces keeps growing. State: recurring. (chat, 28.12) <!-- PR56 -->
+- No single home for links and documents, so they get asked for again. State: recurring. (chat, 27 to 28.12) <!-- PR15 -->
+- WhatsApp does not fit the work, and many tools were proposed in its place. State: being addressed (a Discord open to all). (chat, 27 to 28.12) <!-- PR25 -->
+- No agreed use case for what the model should do. State: recurring. (chat, 27 to 28.12) <!-- PR12 T123 -->
+
+## Resources
+
+Descriptions are as given; most links not checked by us.
+
+- [`Romanian-AI-Initiative` on GitHub](https://github.com/Romanian-AI-Initiative) and its [`contributors`](https://github.com/Romanian-AI-Initiative/contributors) repository (chat, 28.12) <!-- R154 R155 -->
+- A Hugging Face space for the group: offered by a member; no link posted in the main group; [not settled](../where.md#a-space-for-the-group) (chat, 28.12) <!-- R55 T142 -->
+- [Neurograf on Hugging Face](https://huggingface.co/Neurograf): existing Romanian models, a possible demo baseline (chat, 27 to 28.12) <!-- R29 R156 -->
+- [OpenLLM-Ro evaluation harness](https://github.com/OpenLLM-Ro/lm-evaluation-harness): the Romanian community's existing evaluation harness (chat, 28.12) <!-- R133 -->
+- [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash): the open model behind the community bot (chat, 28.12) <!-- R165 -->
+
+## Skills wanted
+
+From the roles sheet:
+
+- AI applications engineer: apps, agents, integration.
+- Inference engineer: making models run fast and serving them (**open**).
+- Security specialist: cybersecurity, protecting data and models (**open**).
+- Product strategist: use cases and specialisation.
+- Physical AI and robotics engineer.
+- Fine-tuning engineer (listed under department 06).
+- From the organizer's proposed role types: maintainers (who integrate contributions in GitHub) and reviewers (who check contributions). (chat, 28.12) <!-- P149 -->
+
+Offered in the chat: self-hosting and security experience (chat, 28.12). <!-- T164 -->
+
+## Where to talk
+
+- Discord by working group: https://discord.gg/kBUnDrbmE9, forum `#g5`. Announced 28.12; for the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by the group. (chat, 28.12) <!-- R153 -->
+- GitHub: [`Romanian-AI-Initiative`](https://github.com/Romanian-AI-Initiative).
+- WhatsApp group: [link in the pinned message]. Roles sheet: [link in the pinned message].
+- First community call: Monday 4 January 2027, 19:00 to 21:00 Romania time (18:00 to 20:00 CET). Sign-up: [link in the pinned message].
+- How to join a group at all: [index](README.md).
+
+(chat, 27 to 28.12) <!-- R1 R58 R77 R153 R113 P174 -->
+
+## How to help now
+
+For Sprint 01 the organizer encouraged each member to take at least one concrete task, by expertise and availability (chat, 28.12). <!-- P122 Q148 --> The demonstrator's proposer asked to work with G4 on evaluation and with G1/G2 on future models and data sets (chat, 28.12). <!-- P117 Q152 -->
