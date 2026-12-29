@@ -1,6 +1,6 @@
 # Glossary
 
-Terms a newcomer is likely to meet, with where each comes up. Definitions are short, general explanations; the bracket says where the term appears in the initiative. State as of 28.12.2026, 21:13 Romania time.
+Terms a newcomer is likely to meet, with where each comes up. Definitions are short, general explanations; the bracket says where the term appears in the initiative. State as of 29.12.2026, 19:54 Romania time.
 
 Jump to: [Two numberings](#two-numberings-for-the-work-easy-to-mix-up) · [Names](#names) · [Sources](#sources-named-in-brackets) · [How the work is organised](#how-the-work-is-organised) · [Building a model](#building-a-model) · [Data](#data) · [Testing](#testing) · [Compute](#compute) · [Projects mentioned](#projects-mentioned) · [Law, licences, governance](#law-licences-governance)
 
@@ -35,8 +35,10 @@ The **framework groups G1 to G7** are used by the roles document, the organizer'
 
 ## Names
 
-- **RAI**: Romanian AI Initiative, the community. In formation; no legal form yet. Also used as a model prefix (RAI-100M, RAI-1B and so on). Comes up: everywhere. (chat, 27.12; roles document, 27.12) <!-- P164 -->
+- **RAI**: Romanian AI Initiative, the community. In formation; no legal form yet. Also used as a model prefix (RAI-100M, RAI-1B and so on). Comes up: everywhere. The project's name is not settled: the main group was briefly renamed "ARION" on 29.12, then "RAI", and the organizer said the name would be agreed on Discord. Members raised neutral against patriotic names, use abroad and trademark conflicts (for example the Italian broadcaster RAI); a member offered a trademark availability search. (chat, 27 to 29.12; roles document, 27.12) <!-- P164 Q232 PR79 T212 -->
 - **CRAI**: a light suggestion to name the chat or agent app CRAI (short for "ChatRAI"). No reaction. (chat, 28.12) <!-- P178 -->
+- **ARION**: the main group's name for a short while on 29.12, also a name and brand proposal on Discord. The project's name is not settled. (chat, 29.12) <!-- Q232 T213 -->
+- **DACIC AI**: the name in a member's funding pitch; members reacted against it. (chat, 29.12; funding pitch) <!-- R197 -->
 - **WhatsApp community**: the main group sits inside a WhatsApp community; opening more groups there (one per working group) was suggested, and so was a Discord server instead. (chat, 27.12 and 28.12) <!-- Q58 Q155 -->
 
 ## Sources named in brackets
@@ -49,11 +51,15 @@ The **framework groups G1 to G7** are used by the roles document, the organizer'
 
 ## How the work is organised
 
+- **Organizer**: in this map, one of the two people who started the initiative, who posted the framework and the vision statements; on 29.12 they said they had only lit the spark and asked for someone to lead further. (chat, 29.12) <!-- P222 -->
+- **Admin**: a member who manages the main WhatsApp group; since 29.12 only admins can send messages there. (chat, 29.12) <!-- T231 -->
+- **Recap ("mini guide")**: an admin's note for new members: what RAI is, ground rules, the roles sheet, the Discord, the 4 January meeting, Leads and the GitHub organisation. Posted three times, on 28 and 29.12. (chat, 28 and 29.12) <!-- T192 -->
+- **Lead (per area)**: in an admin's recap, each development area and fundraising has a Lead, to be voted on merit; none is confirmed (an admin, 29.12). Names listed as Lead are self-proposed. (chat, 28 and 29.12) <!-- P213 Q242 -->
 - **Town hall**: a meeting open to the whole community. The first is on 4 January; the Discord by working group (invite kBUnDrbmE9) has a voice channel with this name. (chat, 28.12) <!-- R153 -->
 - **Sprint**: a short, fixed period with a goal. Sprint 01, "Foundation Week", runs 28 December to 4 January. (chat, 28.12) <!-- P122 -->
 - **Deliverable**: a concrete result a person or group hands in. Comes up: the sprint and the sheet. (chat, 28.12) <!-- T88 T114 -->
 - **Interim technical committee**: a self-formed list, not elected (five signed up, committee document), proposed for criteria, comparing solutions and first experiments, until 1 March; still accepts new members (said in the chat). Members asked for its discussions to be visible to all. (committee document; chat, 28.12) <!-- R126 P167 Q187 Q190 PR43 -->
-- **Interim coordinator**: a temporary facilitator for one group, to be chosen by the group; not a sole decision maker. (framework, 28.12) <!-- T116 P147 -->
+- **Interim coordinator**: a temporary facilitator for one group, to be chosen by the group; not a sole decision maker. None chosen as of 29.12. (framework, 28.12; chat, 29.12) <!-- T116 P147 -->
 - **Maintainer**: the person who manages and merges contributions on GitHub. Also proposed on 27.12: three interim maintainers until 1 March (outdated: replaced by the interim technical committee proposal). (framework, 28.12; chat, 27.12) <!-- T65 P79 P149 -->
 - **Role types in the framework**: project manager, group lead, technical lead, task owner, contributor, reviewer, maintainer. One person may hold several. (framework, 28.12) <!-- T114 -->
 - **Status words**: the framework lists Nealocat (unassigned), Propus (proposed), Interimar (interim), Validat (validated), Necesită clarificare (needs clarifying). The sheet's own list is Propus, De confirmat, Confirmat, Încheiat, Refuzat. The two do not match yet. (framework, 28.12; roles sheet) <!-- T117 -->
@@ -61,16 +67,18 @@ The **framework groups G1 to G7** are used by the roles document, the organizer'
 - **RACI**: a table saying who is Responsible, Accountable, Consulted, Informed for each decision. In the roles document; questioned in the chat. (roles document, 27.12) <!-- R37 T66 -->
 - **Decision register**: a public list of decisions and who made them. Proposed in the framework and supported in the chat; nobody has started it yet. (framework, 28.12; chat, 28.12) <!-- T121 P153 -->
 - **Brief**: a short note each interested person would write before the first call; proposed by a member, and a shared folder was set up for it. (chat, 27.12) <!-- T70 -->
-- **Welcome text and ground rules**: posted in the main group on the evening of 28.12 by the creator of the Discord by working group. Three rules proposed: keep discussion on substance rather than individuals, hold technical talk in the open group channels, and no advertising. No reaction yet. (chat, 28.12) <!-- T168 P191 -->
+- **Welcome text and ground rules**: a welcome text posted on the evening of 28.12 by the creator of the Discord by working group carried three rules (substance rather than individuals, technical talk in the open group channels, no advertising). An admin's recap then posted them as basic rules, the third widened to spam, ads, self-promotion outside the project and own or hidden interests. Not voted. (chat, 28 and 29.12) <!-- T168 P191 T192 -->
 
 ## Building a model
 
 - **LLM**: large language model, a program trained on text to read and write language.
 - **Parameters (M, B)**: the size of a model, in millions or billions of adjustable numbers. Sizes mentioned: 100M, 1B, 2B, 3B, 8B, 10B. (chat, 27.12 and 28.12) <!-- T82 P164 -->
 - **Token**: a piece of text (a word or part of one) that a model reads. Training size is counted in tokens. <!-- R48 -->
-- **Tokenizer**: the tool that splits text into tokens. A Romanian-aware one needs fewer tokens for the same text. Comes up: G2. (chat, 27.12) <!-- R48 Q124 T26 T145 -->
+- **Tokenizer**: the tool that splits text into tokens. A Romanian-aware one needs fewer tokens for the same text, often compared as tokens per word. Comes up: G2. (chat, 27 and 29.12) <!-- R48 Q124 T26 T145 AS416 -->
 - **BPE / SuperBPE**: ways to build a tokenizer by merging frequent pieces; SuperBPE also merges across words. (chat, 27.12) <!-- R118 Q124 -->
 - **Pretraining**: the first and largest training, on huge amounts of plain text. Comes up: G1. (chat, 28.12) <!-- T7 -->
+- **Checkpoint**: a saved copy of a model during or after training. Comes up: a member's published 300M base checkpoint. (chat, 29.12) <!-- R212 -->
+- **Proof of concept (POC)**: a small first build that shows an idea can work. An admin asked for many of them; whether to build them before agreeing an architecture is contested. (chat, 29.12) <!-- T206 PR77 -->
 - **From scratch**: pretraining a model from random starting values, not from an existing model. (chat, 27.12) <!-- P28 Q75 -->
 - **Continued pretraining**: more pretraining on top of an existing open model, here with Romanian text. (chat, 27.12) <!-- T21 Q20 -->
 - **Fine-tuning**: adapting a trained model to a task or style. (chat, 27.12) <!-- Q3 -->
@@ -117,9 +125,9 @@ The **framework groups G1 to G7** are used by the roles document, the organizer'
 - **GPU**: the processor used to train models. **H100, B200, B300, Vera Rubin, V100** are NVIDIA types; **Gaudi2** is Intel's. (chat, 27.12 and 28.12) <!-- R9 R92 R165 -->
 - **HPC**: high-performance computing, large clusters. **SLURM** is software that queues jobs on them. (chat, 27.12) <!-- R93 -->
 - **GPUaaS / neocloud**: renting GPUs as a service / newer cloud firms that specialise in it. (chat, 27.12) <!-- R28 -->
-- **EuroHPC**: the EU's joint supercomputing programme. Its **AI Factories** give compute through calls (Playground, Fast Lane, Large Scale, AI for Science); applying needs an institution or an eligible company. (chat, 27.12) <!-- R19 Q63 T22 -->
+- **EuroHPC**: the EU's joint supercomputing programme. Its **AI Factories** give compute through calls (Playground, Fast Lane, Large Scale, AI for Science); applying needs an institution or an eligible company. A representative of ICI Bucharest said there are HPC and AI Factory access calls and that an entity must apply. (chat, 27 and 29.12) <!-- R19 Q63 T22 AS414 Q254 -->
 - **RO AI Factory**: a Romanian consortium in the AI Factories programme; a member noted large training there only from the end of 2027. (chat, 27.12) <!-- R15 -->
-- **AIRi@UTCN**: an AI research institute in Cluj with GPUs (capacity is a member's claim). (chat, 27.12) <!-- R9 R52 -->
+- **AIRi@UTCN**: an AI research institute in Cluj with GPUs (capacity is a member's claim). On 29.12 members spoke of Orange B200 servers there and of the group likely being able to use them; no access is agreed. (chat, 27 and 29.12) <!-- R9 R52 AS391 AS392 -->
 - **ELI-NP / IFIN-HH (Măgurele)**: physics institutes with computing used to train Neurograf. (chat, 27.12) <!-- R31 -->
 - **UTCN, UPB, ICI**: universities in Cluj and Bucharest and a Bucharest informatics institute, mentioned as possible partners. **RACAI**: the Romanian Academy's AI research institute; it publishes RoWordNet, a Romanian lexical database, shared on 28.12. (chat, 27.12 and 28.12) <!-- R5 R11 R16 R164 R173 -->
 
