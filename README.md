@@ -1,12 +1,12 @@
 # Wayfinding: Romanian AI Initiative
 
-The Romanian AI Initiative (RAI), a volunteer effort to build an open language model for Romanian, started in a WhatsApp group on 27 December 2026 and spread fast, with several spaces started in parallel. Counted in steps people took rather than in views, by the evening of 28.12: <!-- R1 PR56 -->
+The Romanian AI Initiative (RAI), a volunteer effort to build an open language model for Romanian, started in a WhatsApp group on 27 December 2026 and spread fast, with several spaces started in parallel. Counted in steps people took rather than in views, as of 29.12.2026, 19:54 Romania time: <!-- R1 PR56 -->
 
-- about 200 people in the main group (a member's count); the chat's own notices show nearly 200 joins and fewer than 20 leaves (chat) <!-- AS337 -->
-- more than 80 have written at least one message (chat)
-- about 85 people listed as active in the roles sheet, about 25 of whom gave their available hours, around 260 a week in total; close to 40 list at least one self-claimed role, across about 50 active role placements, about 10 marked 'confirmed' in the draft sheet (self-claimed; nobody is appointed) (roles sheet, 28.12) <!-- R58 -->
-- about 15 people have a file in the contributors list of the `Romanian-AI-Initiative` GitHub organisation, almost all added by pull request within hours of the call to do so. (GitHub) <!-- T141 R155 -->
-- about 55 people on the Discord by working group (the organizer's count) (chat, 28.12) <!-- AS332 AS365 -->
+- about 300 people in the main group (an admin's count, 29.12); the chat's own notices show around 340 joined and about 35 left (our count) <!-- AS337 AS386 -->
+- more than 100 have written at least one message (our count, chat)
+- about 100 people listed as active in the roles sheet, about 45 of whom gave their available hours, around 360 a week in total; close to 50 list at least one self-claimed role, across about 75 placements, about 10 marked 'confirmed' in the draft sheet (self-claimed; nobody is appointed) (roles sheet, 29.12) <!-- R58 -->
+- close to 30 files in the contributors list of the `Romanian-AI-Initiative` GitHub organisation (GitHub, 29.12) <!-- T141 R155 -->
+- about 95 of about 300 on the Discord by working group (the organizer's count, 29.12) <!-- AS332 AS365 AS387 -->
 
 > [!NOTE]
 > It is **in formation**: no legal form yet, many proposals, nothing officially decided. This page indexes what has been gathered so far.
@@ -21,17 +21,18 @@ Unfamiliar word? See the [glossary](glossary.md). Times are Romania time. Simila
 ## New here?
 
 - **Not in yet?** The Discord invite below is a public link.
-- **Just joined?** New members cannot see older messages (a member, 28.12). The group's message history was shared in the main group repeatedly on the evening of 28.12. The roles sheet and the Discord by working group were pinned in the main group (chat, 27 and 28.12). Asked for the main Discord channel, a member pointed to `#general` of the Discord by working group. See the [newcomer FAQ](questions.md#newcomer-faq). <!-- Q196 Q212 T178 Q223 -->
+- **Just joined?** New members cannot see older messages (a member, 28.12). Since 29.12 only admins can post in the main group; an admin said it is for what concerns the whole community and the rest belongs on Discord. An admin posted a [recap for new members](where.md#main-whatsapp-group) on 28.12 and twice more on 29.12. The roles sheet and the Discord by working group were pinned in the main group (chat, 27 and 28.12). Asked for the main Discord channel, a member pointed to `#general` of the Discord by working group. See the [newcomer FAQ](questions.md#newcomer-faq). <!-- Q196 Q212 T178 Q223 T231 T192 -->
 - **Paid or voluntary?** The project is open source, at an early stage and voluntary (answered on 28.12 by the creator of the Discord by working group). Each member updates the roles sheet themselves and picks their own role; next steps are discussed at the 4 January call (the same answer). (chat, 28.12) <!-- Q208 AS351 Q207 -->
-- **Ground rules proposed** (main group; no reaction yet): keep discussion on substance rather than individuals, hold technical talk in the open group channels, and no advertising. (chat, 28.12) <!-- P191 T168 R168 -->
+- **Ground rules** (in an admin's recap; not voted): talk about ideas and decisions, not people; keep technical talk in the departments' public channels; no spam, ads, self-promotion outside the project or own or hidden interests. (chat, 28 and 29.12) <!-- P191 T168 R168 T192 -->
 
 ## In one minute
 
-- **Aim, as stated so far:** a capable LLM for Romanian. [Goal and scope](decisions.md#1-goal-and-scope) are open. (chat, 28.12)
-- **What the model is for, and for whom**, was asked again on the evening of 28.12, with no direct answer. (chat, 28.12) <!-- Q218 P209 -->
+- **Aim, as the organizer stated it** (29.12; not a vote): a generalist, multilingual model able to reason, program and power agentic systems, competitive internationally, under its builders' own technological control, reached in stages ([vision](vision-and-principles.md#1-the-vision-as-the-organizer-set-it-out)). [Goal and scope](decisions.md#1-goal-and-scope) are not decided. (chat, 29.12) <!-- P230 -->
+- **What the model is for, and for whom**, was asked again on 28 and 29.12. The organizer left strategy, architecture, data, compute and evaluation to the teams. (chat, 28 and 29.12) <!-- Q218 P209 Q236 -->
 - **Next dates** ([all dates](timeline.md#planned-dates)): <!-- T116 P147 T122 P181 R153 T20 -->
-  - **29.12 and 30.12:** each group picks an interim coordinator, then shares out tasks (framework, 28.12; proposed).
-  - **Monday 4 January 2027, 19:00 to 21:00 Romania time** (18:00 to 20:00 CET): first community call. Sign-up: [link in the pinned message] (chat, 27.12).
+  - **29.12 and 30.12:** the framework (28.12; proposed) has each group pick an interim coordinator, then share out tasks. No coordinator chosen as of 29.12, 19:54; an admin's recap speaks of a Lead per area to be voted, and none is confirmed (chat, 29.12). <!-- P213 Q242 -->
+  - **30.12, 14:00** (time zone not stated): Legal, Governance, Safety and Linguistics members are asked to answer in a Discord thread (a self-proposed lead, chat, 29.12). <!-- T211 -->
+  - **Monday 4 January 2027, 19:00 to 21:00 Romania time** (18:00 to 20:00 CET): first community call, described in an admin's recap as two hours on getting to know each other, vision, roles and next steps. Sign-up: [link in the pinned message] (chat, 27 to 29.12). <!-- T192 -->
 
 ## Start before 4 January
 
@@ -39,7 +40,7 @@ Proposed by the organizer on 28.12 (the Sprint 01 message and the framework). <!
 
 1. **Pick a working group** below ([groups at a glance](working-groups/README.md#the-groups-at-a-glance), [how to join](working-groups/README.md#how-to-join-a-group-today-as-proposed)).
 2. **Fill your own rows in the roles sheet** ([link in the pinned message], in Romanian). The framework asks for: main group (G1 to G7), role, skills, hours a week, whether you can coordinate, first deliverable; the sheet itself has a members tab (name, skills, city, hours a week) and an allocations tab with one row per member in a department, with a role and hours a week (departments 01 to 08). Members from the organizer's member list (PDF) are already in it. (roles sheet; framework, 28.12) <!-- R58 R36 T114 -->
-3. **Find your group's channel** (G1 to G7). The framework asks for one Discord, open to all members, with seven work channels G1 to G7, but does not name a server. The Discord by working group has a forum per group (#g1 to #g7). (framework; chat, 28.12) <!-- R153 -->
+3. **Find your group's channel** (G1 to G7). The framework asks for one Discord, open to all members, with seven work channels G1 to G7, but does not name a server. The Discord by working group has a forum per group (#g1 to #g7). An admin's recap points to it, picking departments on entry. (framework; chat, 28 and 29.12) <!-- R153 T192 -->
 4. **Take at least one concrete task** that fits your skills and time. (chat, 28.12)
 
 ## Working groups
@@ -60,24 +61,24 @@ The roles sheet's departments 01 to 08 [don't match G1 to G7 one to one](working
 
 ## Where things are
 
-No Discord or GitHub space has been chosen by the group.
+No group vote on any space was seen in the chat; an admin said the Discord was chosen through discussion. An admin's recap names the Discord by working group for targeted communication and `Romanian-AI-Initiative` for code, documents and repositories; the organizer reposted that second line twice. (chat, 28 and 29.12) <!-- T192 P214 -->
 
 | Space | Link | What its creator said it is for | State |
 | --- | --- | --- | --- |
-| Main WhatsApp group <!-- R1 --> | [link in the pinned message] | Not stated | Close to 200 people, very busy |
-| Discord by working group <!-- R153 --> | https://discord.gg/kBUnDrbmE9 | Whole community, a forum per group | In use; about 55 members (the organizer's count); pinned in the main group on 28.12 <!-- AS365 --> |
-| GitHub Romanian-AI-Initiative <!-- R154 R155 Q186 --> | https://github.com/Romanian-AI-Initiative | RAI's organisation, open to all | In use |
-| Contributors list (add yourself) <!-- R155 T141 --> | https://github.com/Romanian-AI-Initiative/contributors | Open a pull request that adds `contributors/<your-github-username>.md`; if it changes only your own file, it merges itself within about 10 minutes, otherwise a comment says what to fix | In use; about 15 people so far |
-| Roles sheet <!-- R58 --> | [link in the pinned message] | An editable register where everyone enters themselves before the next call, with a GPU resources tab | The organizer's framework calls it the record |
+| Main WhatsApp group, named RAI <!-- R1 T231 --> | [link in the pinned message] | Not stated | About 300 people; only admins post since 29.12 |
+| Discord by working group <!-- R153 --> | https://discord.gg/kBUnDrbmE9 | Whole community, a forum per group | In use; about 95 members (the organizer's count); pinned in the main group on 28.12 <!-- AS365 AS387 --> |
+| GitHub Romanian-AI-Initiative <!-- R154 R155 Q186 --> | https://github.com/Romanian-AI-Initiative | RAI's organisation, open to all | In use; about 25 members; repositories `contributors` and `wayfinding` |
+| Contributors list (add yourself) <!-- R155 T141 --> | https://github.com/Romanian-AI-Initiative/contributors | Open a pull request that adds `contributors/<your-github-username>.md`; if it changes only your own file, it merges itself within about 10 minutes, otherwise a comment says what to fix | In use; close to 30 files |
+| Roles sheet <!-- R58 --> | [link in the pinned message] | An editable register where everyone enters themselves before the next call, with a GPU resources tab | The organizer's framework calls it the record; an admin's recap points members to it for now |
 
-Sources: chat, 27 and 28.12; framework, 28.12. More, including what is not settled: [where.md](where.md).
+Sources: chat, 27 to 29.12; framework, 28.12; public GitHub page, checked 29.12. More, including [work members have published](where.md#work-members-have-published) and what is not settled: [where.md](where.md).
 
-On the evening of 28.12 the organizer and others asked to move technical talk from WhatsApp to Discord. (chat, 28.12) <!-- P183 T188 -->
+On 29.12 the organizer, an admin and several members repeatedly asked to move discussion to Discord, and at 18:10 an admin set the main group so only admins can send messages. (chat, 29.12) <!-- P183 T188 T231 -->
 
 ## In practice so far, and open
 
-- **In practice so far** (not a group decision), provisionally: first call 4 January; Sprint 01 (not voted); a forum per group; self-formed interim committee (a list, not elected), five signed up in a document headed as a proposal, not a vote (committee document), until 1 March 2027. (chat, 27 and 28.12) [Details](decisions.md#a-in-place-in-practice-not-a-group-decision). <!-- Q13 Q148 Q153 Q119 P92 -->
-- **Open:** goal, direction, governance, committee openness, which spaces, numbering, legal form, licence, data, compute and funding, and what the model is for. See [open decisions](decisions.md#c-open-decisions) and [tensions](tensions.md). (chat, 28.12) <!-- Q217 Q218 -->
+- **In practice so far** (not a group decision), provisionally: first call 4 January; Sprint 01 (not voted); a forum per group; only admins post in the main group; self-formed interim committee (a list, not elected), five signed up in a document headed as a proposal, not a vote (committee document), until 1 March 2027. (chat, 27 to 29.12) [Details](decisions.md#a-in-place-in-practice-not-a-group-decision). <!-- Q13 Q148 Q153 Q119 P92 T231 -->
+- **Open:** goal, direction, governance, leads, committee openness, which spaces, numbering, the name, legal form, licence, data, compute and funding, and what the model is for. See [open decisions](decisions.md#c-open-decisions) and [tensions](tensions.md). (chat, 28 and 29.12) <!-- Q217 Q218 Q232 Q242 -->
 
 ## More
 

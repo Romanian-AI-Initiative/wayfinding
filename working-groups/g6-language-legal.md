@@ -7,20 +7,21 @@
 
 This group covers Romanian language, rights to texts, licences and the EU AI Act (roles document, 27.12). A member who offered on 28.12 to join the legal work also proposed work on legal form and on rules for voting and mandates. In the framework it is **G6**.
 
-**Numbering note:** the closest department in the roles sheet is **07 Governance, Legal & Security**. They don't match: the sheet puts linguists in **03 Data, NLP & Tokenizer**, and puts security in 07 while the framework puts security in G5. In one chat question "G6" was used for department 06 (Inference & AI Applications); that work is described under G5.
+**Numbering note:** the closest department in the roles sheet is **07 Governance, Legal & Security**. They don't match: the sheet puts linguists in **03 Data, NLP & Tokenizer**, and puts security in 07 while the framework puts security in G5. In one chat question "G6" was used for department 06 (Inference & AI Applications); that work is described under G5. On 29.12 the self-proposed lead for Governance, Legal & Security noted that the sheet's department and the `#g6-lingvistica-licente-ai-act` channel do not overlap exactly, and asked for the members and sub-divisions (linguistics, legal for data and research, governance) to be made clear (chat, 29.12). <!-- T210 -->
 
 **New here?** [Where to talk](#where-to-talk)
 
-Draft, as of 28.12.2026 (evening). Everything here is provisional. RAI is in formation, with no legal form yet. Nothing here is legal advice. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation, with no legal form yet. Nothing here is legal advice. Sources are in brackets.
 
 ## Status
 
-- **People:** department 07 lists 5 people; one is marked "confirmed" in the draft sheet (self-claimed; nobody is appointed). Language roles in department 03 (linguist, computational linguist) have self-proposed people, none marked "confirmed". (roles sheet, 28.12 evening) <!-- departamente tsv 07; roluri tsv; alocari tsv -->
+- **People:** department 07 lists about 10 people; one is marked "confirmed" in the draft sheet (self-claimed; nobody is appointed). Language roles in department 03 (linguist, computational linguist) have self-proposed people, none marked "confirmed". (roles sheet, 29.12) <!-- departamente tsv 07; roluri tsv; alocari tsv -->
 - A member offered on 28.12 to join the governance and legal work (legal form, contributor agreement and corpus licence drafting, voting and mandates rules, AI Act and copyright) and invited others with legal training to join. Another member offered help on intellectual property (28.12). (chat, 28.12) <!-- T156 T162 -->
-- **Coordinator:** nobody appointed. The draft roles sheet lists no lead for department 07, and no candidacy was announced in the chat. (roles sheet, 28.12 evening; chat up to 28.12) <!-- P34 AS57 departamente tsv 07; alocari tsv -->
-- **Interim coordinators:** Proposed: interim coordinators are chosen on 29.12 by open candidacies, then consensus or a quick vote (framework, 28.12). State: supported: members asked for such a process before it was posted; no reply to the 28.12 text itself. A later agenda proposal lists it for 4 January (chat, 27 and 28.12). <!-- P147 T116 T124 P181 T147 -->
-- **Roles open:** none of the legal or language roles is marked fully open. The sheet's skills tab marks copyright and AI licensing as a skill to strengthen. (roles sheet, 28.12 evening) <!-- roluri tsv; competente tsv -->
+- **Coordinator:** nobody appointed. The draft roles sheet lists a self-proposed lead for department 07; on 29.12 that member wrote that they had proposed themselves for it and that others on the legal team should not hesitate if they want the role. (roles sheet; chat, 29.12) <!-- P34 AS57 T210 departamente tsv 07; alocari tsv -->
+- **Interim coordinators and leads:** the framework of 28.12 proposed choosing interim coordinators on 29.12, and none was chosen in the chat by then. An admin's recap says each development area and fundraising needs a Lead, to be voted on merit, and that own initiative often wins; on 29.12 an admin said no leads are confirmed yet. A later agenda proposal lists coordinators for 4 January (framework, 28.12; chat, 28 and 29.12). <!-- P147 T116 T124 P181 T147 P213 Q242 AS375 T193 -->
+- **Roles open:** none of the legal or language roles is marked fully open. The sheet's skills tab marks copyright and AI licensing as a skill to strengthen. (roles sheet, 29.12) <!-- roluri tsv; competente tsv -->
 - **Who decides (proposed):** in the roles document, central coordination answers for the model licence and AI Act, and G6 does the work. State: proposed; its decision table as a whole is contested. (roles document, 27.12) <!-- R37 P158 -->
+- **Invitations (29.12):** at 11:55 the self-proposed lead invited Legal, Governance and Safety members, and those interested in linguistic testing and validation, to a Discord channel, to see who and how many there are and what each can cover. At 12:48 they invited Legal, Governance, Safety and Linguistics members to answer in a different Discord thread by 30.12, 14:00 (no time zone stated) (chat). <!-- T211 -->
 
 ## Deliverables
 
@@ -41,7 +42,9 @@ The 15 January date is part of the roles document's January–February plan; the
 - **Open.** What licence does the RoSfera corpus have, and could RAI use it? (chat, 27.12) <!-- Q94 R54 -->
 - **Open.** Should the SFT pilot, its rules and licence go on the 4 January agenda? (chat, 27.12) <!-- Q137 T79 -->
 - **Open.** Why is there an organisation chart and coordinators before rules for choosing them? (chat, 27.12) <!-- Q118 -->
-- **Partly.** Who handles licences, text rights and the AI Act? Members offered the technical AI Act side and research; a member has since offered legal help. (chat, 27 to 28.12) <!-- Q21 Q34 T156 -->
+- **Partly.** Who handles licences, text rights and the AI Act? Members offered the technical AI Act side and research; a member has since offered legal help, and on 29.12 a member proposed themselves as lead of Governance, Legal & Security (self-proposed). (chat, 27 to 29.12) <!-- Q21 Q34 T156 T210 -->
+- **Partly.** Should legal be separate from governance, safety and risk? A member asked and said they are often confused; another replied that legal sits in governance, close to security and model safety; an admin, that a split makes sense once there is enough activity to need it. (chat, 29.12) <!-- Q244 P242 T217 -->
+- **Open.** Who takes the legal side of a proposed open register of data sources? (chat, 29.12) <!-- Q233 -->
 - **Partly.** Should the work sit under a company or an organisation, for protection? (chat, 27.12) <!-- Q22 -->
 - **Partly.** Which institution would coordinate a EuroHPC application? A partner university was suggested until there is an entity; none chosen. (chat, 27.12) <!-- Q63 -->
 - **Partly.** Is a translated web corpus (FineWeb-EDU) legally usable? Website opt-outs were said to be respected; the translation model's terms were not answered. (chat, 27.12) <!-- Q66 -->
@@ -57,10 +60,12 @@ The 15 January date is part of the roles document's January–February plan; the
 
 On the table: an association, an SRL (limited company), a university partnership, a consortium, or a host organisation. (chat, 28.12; roles document, 27.12) <!-- T156 P14 -->
 
+- On 29.12, in a message about the name, the organizer wrote that it is probably best to stay an informal group; later that day a member said talks with chip vendors need a legal entity (an NGO, as they see it), and an HPC institute representative said an entity has to apply for the access calls. No decision. (chat, 29.12) <!-- P223 AS377 AS412 AS414 -->
 - For having an entity before money or applications: protection for contributors; someone who can apply for public compute. State: supported. (chat, 27.12) <!-- P14 AS36 T12 -->
 - For a partner university until then: said to be the realistic route to free EuroHPC access, which is for AI SMEs, startups and publicly funded researchers. State: supported. (chat, 27.12) <!-- AS124 -->
 - Against needing an institution at all: an earlier message said companies in the group can apply themselves. State: contested. (chat, 27.12) <!-- AS117 AS52 -->
 - Whatever the form, keep the entity and control in the EU, with training and hosting on EU servers. State: supported. (chat, 27.12) <!-- P61 AS119 T50 -->
+- **EU sovereignty requirements:** a member said the question will stay, and that CADA and other EU frameworks in preparation foresee AI technologies developed in, with resources from, and hosted in the EU. State: a member's claim, not checked by us. (chat, 29.12) <!-- AS413 -->
 
 ### Licences and openness
 
@@ -75,6 +80,10 @@ On the table: an association, an SRL (limited company), a university partnership
 
 - A CLA (contributor licence agreement, a signed agreement) was named by the creator of `Romanian-AI-Initiative` for that organisation, to be set in the first sprint. A member offered legal help, including drafting a CLA and the SFT corpus licence. (chat, 28.12; public GitHub page) <!-- Q180 T156 -->
 
+### Name and trademarks
+
+- A member offered help with branding and trademark protection, and to search international trademark databases for 2 or 3 candidate names, to avoid conflicts. State: offered; the name is to be agreed on Discord (see [G7](g7-partners.md)). (chat, 29.12) <!-- Q232 T212 R200 PR79 -->
+
 ### The hand-written SFT corpus
 
 - Pilot of 20 examples per person with a short writing guide, check quality, then scale. State: in the sprint plan; volume contested. For: quality first. Against: small models may need many more examples. (chat, 27 to 28.12) <!-- P98 P100 R121 -->
@@ -87,6 +96,8 @@ On the table: an association, an SRL (limited company), a university partnership
 
 ### Data rights and AI Act process
 
+- A register of data sources in GitHub: origin, licence, personal data, right of use and who checked; its proposer is looking for one person for data and one for legal matters. State: proposed; no one signed up in the chat. See [G2](g2-data.md). (chat, 29.12) <!-- P218 T196 Q233 -->
+- In a member's strategy plan (a proposal, nothing voted): 10 sources in a register by 1 March, each with licence, origin and who checked; without a person responsible for rights and data by 18 January nothing is collected; a source without a clear licence is not used. (strategy plan, 28.12) <!-- P219 AS379 AS381 -->
 - No source enters the corpus without a recorded licence; a lawyer is needed, not only volunteers. State: supported. (roles document, 27.12) <!-- P163 -->
 - Check where every dataset comes from and its licence, including the terms of any translation model used. State: supported. (chat, 27.12) <!-- P64 T51 -->
 - Respect website opt-outs (robots.txt) and let owners check whether their page was used. State: no reaction. (chat, 27.12) <!-- P65 -->
@@ -95,7 +106,8 @@ On the table: an association, an SRL (limited company), a university partnership
 
 ### Voting and mandates
 
-- Legal as a separate function serving all departments, led by safety and risk. State: proposed, no reaction. (chat, 28.12) <!-- P208 T181 -->
+- A Lead for each development area and for fundraising, voted on merit, own initiative often winning. State: in an admin's recap; no vote seen; no leads confirmed. (chat, 28 and 29.12) <!-- P213 AS375 Q242 -->
+- Legal as a separate function serving all departments, led by safety and risk. State: proposed on 28.12 with no reaction; the question came back on 29.12 and was contested: a member asked about keeping legal separate, another sees it within governance. (chat, 28 and 29.12) <!-- P208 T181 P242 -->
 - Interim technical committee (today a self-formed list, not elected) until 1 March 2027; then active contributors elect a new one, based on documented, peer-reviewed contributions. State: in the committee document, supported; for discussion on 4 January. (committee document) <!-- P167 P92 T126 T67 Q119 -->
 - Interim coordinator per group: open candidacies, consensus or a quick vote, mandate to 1 March, reconfirmed 4 January. State: the organizer's proposal, supported: members asked for such a process before it was posted; no reply to the 28.12 text itself. (chat, 27 and 28.12) <!-- P147 P148 -->
 - Start interim, review roles after some months by real contributions. State: taken up by the organizer. (chat, 27 to 28.12) <!-- P76 P74 -->
@@ -124,8 +136,8 @@ Members' claims or guesses, not checked by us.
 
 ## Known problems
 
-- Licences, text rights and the AI Act have no owner and no lawyer. State: acknowledged; on 28.12 a member offered legal help, and the offer is open. (chat, 27 to 28.12) <!-- PR10 T156 -->
-- No legal entity: no protection for contributors, no applicant for public compute. State: acknowledged. (chat, 27 to 28.12) <!-- PR11 -->
+- Licences, text rights and the AI Act have no appointed owner. State: acknowledged; on 28.12 a member offered legal help, and on 29.12 a member proposed themselves as lead of Governance, Legal & Security (self-proposed). (chat, 27 to 29.12) <!-- PR10 T156 T210 -->
+- No legal entity: no protection for contributors, no applicant for public compute. State: acknowledged. (chat, 27 to 29.12) <!-- PR11 -->
 - Licence and origin of existing and translated data are not established. State: raised. (chat, 27.12) <!-- PR28 -->
 - Translating to fill the data gap adds errors, costs money and may break a provider's terms. State: raised; the terms question is unanswered. (chat, 27.12) <!-- PR20 -->
 - No human-written Romanian conversation data for instruction training. State: being addressed (in the sprint). (chat, 27 to 28.12) <!-- PR37 -->
@@ -154,13 +166,15 @@ Roles in the draft roles sheet (each has someone self-proposed, none marked "con
 - Linguistics specialist: Romanian quality, translation, annotation (department 03).
 - Computational linguist (department 03).
 
+Offered on 29.12: help with branding and trademark protection, and AI safety and governance experience, by members (chat). <!-- T212 R223 -->
+
 Offered so far: the technical side of AI Act work, alongside a lawyer (27.12); to help with Romanian language work (27.12); to write the SFT rules and licence agreement (27.12); a member for legal work (legal form, contributor agreement and SFT corpus licence drafting, voting and mandates, AI Act and copyright, legal evaluation in Romanian) and a member for intellectual property (28.12). (chat) <!-- T32 T28 T78 T156 T162 -->
 
 ## Where to talk
 
-- Discord by working group: https://discord.gg/kBUnDrbmE9, forum `#g6`. For the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by the group. (chat, 28.12) <!-- R153 -->
-- WhatsApp group: [link in the pinned message]. Roles sheet: [link in the pinned message].
+- Discord by working group: https://discord.gg/kBUnDrbmE9, channel `#g6` (`g6-lingvistica-licente-ai-act`), with a pinned resources and scope post for Governance, Legal & Security. For the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by a group vote. An admin's recap names it for targeted communication, and the main group has been admins-only since 29.12, with other discussion pointed to Discord. (chat, 28 and 29.12) <!-- R153 T192 T231 -->
+- WhatsApp group (admins-only since 29.12): [link in the pinned message]. Roles sheet: [link in the pinned message].
 - First community call: Monday 4 January 2027, 19:00 to 21:00 Romania time (18:00 to 20:00 CET). Sign-up: [link in the pinned message].
 - How to join a group at all: [index](README.md).
 
-(chat, 28.12) <!-- R153 -->
+(chat, 28 and 29.12) <!-- R153 -->

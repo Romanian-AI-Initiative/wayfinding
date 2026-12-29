@@ -5,7 +5,8 @@ For AI agents helping to keep this map. Read [CONTRIBUTING.md](CONTRIBUTING.md) 
 - This repo maps a community in formation. You record; you never decide, rank or recommend between members' options.
 - Nothing is officially endorsed or decided until the group has rules for that: describe what people said or did, and how things went in practice.
 - Keep every item's state and source. A change without a source is a question, not a fact.
-- Never write a person's name, handle, phone number, email or personal link, even if it is in what you were given.
+- Never write a person's name, handle, phone number, email or personal link, even if it is in what you were given. People appear as roles.
+- Write only what a source shows: no advice, readings or conclusions of your own, and nothing about what someone will do (a stated intention is reported as that: "a member said they intend to ...").
 - Keep the `<!-- ... -->` trace marks.
 - Every role is not an official appointment: self-determined, a proposal for further review, temporary, and to be clarified later based on contribution. Write 'listed as … (self-proposed)', never that someone was appointed, elected or confirmed.
 - Numbers are approximate and rounded (about 200, around 170 joined). Change one only when its rounded value changes; keep exact values only where exactness is the point (dates, model sizes, versions).

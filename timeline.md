@@ -1,8 +1,8 @@
 # Timeline
 
-All times are **Romania time**. Some other pages date chat sources by the chat export, an hour behind, so messages sent just after midnight Romania time on 28 December can show there as 27.12. Covers 27.12.2026 to 28.12.2026, 21:13, then planned dates. The initiative is in formation: an announcement or a plan is not a community decision.
+All times are **Romania time**. Some other pages date chat sources by the chat export, an hour behind, so messages sent just after midnight Romania time on 28 December can show there as 27.12. Covers 27.12.2026 to 29.12.2026, 19:54, then planned dates. The initiative is in formation: an announcement or a plan is not a community decision.
 
-Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december) · [Planned dates](#planned-dates) · [Model sizes](#model-sizes-and-dates-all-proposed-none-decided)
+Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december) · [29 December](#tuesday-29-december) · [Planned dates](#planned-dates) · [Model sizes](#model-sizes-and-dates-all-proposed-none-decided)
 
 ## Sunday 27 December
 
@@ -81,24 +81,73 @@ Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december
 | 20:33 to 20:45 | A member asks the group to read earlier Romanian AI work first; a paper on Neurograf and learning links are posted | (chat, 28.12) <!-- P204 P205 R68 --> |
 | 20:35 to 20:40 | The organizer asks to move the technical discussion to Discord | (chat, 28.12) <!-- P183 --> |
 | 20:48 | Asked for the main Discord channel, a member points to `#general` of the server by working group | (chat, 28.12) <!-- Q223 --> |
+| 21:51 | A member of the interim technical committee proposes recording a community guideline, starting with what makes someone ineligible (own agenda, personal projects) | (chat, 28.12) <!-- P211 --> |
+| 22:05 | The same member posts the link to this map in the main group | (chat, 28.12) <!-- R187 --> |
+| 22:32 | An admin posts a recap for new members: what RAI is, three ground rules, the roles sheet, the Discord, the 4 January meeting, a Lead per area, one GitHub organisation | (chat, 28.12) <!-- T192 P213 P214 --> |
+| 22:38 to 22:44 | A member notes that the departments differ between the sheet and the Discord; another points to [the three lists](working-groups/README.md#three-lists-that-dont-fully-match) | (chat, 28.12) <!-- AS376 --> |
+
+## Tuesday 29 December
+
+| Time | What happened | Source |
+| --- | --- | --- |
+| 00:22 to 00:59 | A member tool or org chart for who is in which team is discussed; a member offers their own app | (chat, 29.12) <!-- Q230 T194 T195 --> |
+| 00:27 to 00:28 | The organizer asks for proposals of an original name and for a person with traction to lead the effort further, saying they had only lit the spark, and, in a message about the name, that it is probably best to stay an informal group | (chat, 29.12) <!-- P222 P223 Q231 Q232 PR80 --> |
+| 00:28 | A member offers to build an open register of data sources for G2 and G6, with 10 sources by 4 January | (chat, 29.12) <!-- T196 Q233 P218 --> |
+| 00:35 | A member posts a tokenizer comparison demo on Hugging Face and their repository | (chat, 29.12) <!-- R191 R116 --> |
+| 00:57 | A member posts a strategy plan for 4 January to 1 March (PDF, dated 28.12) | (chat, 29.12; strategy plan, 28.12) <!-- T197 R192 P219 P220 --> |
+| 10:07 | An admin says the group is close to 300 members and points newcomers to the recap | (chat, 29.12) <!-- AS386 --> |
+| 10:41 to 10:47 | Members ask what the target is: a generalist or a specialised model, from scratch or from an existing one, what counts as success | (chat, 29.12) <!-- Q236 Q237 Q238 --> |
+| 10:50 | The organizer states the vision: a generalist, multilingual model able to reason, program and power agentic systems, competitive internationally, under its builders' own technological control, reached in stages | (chat, 29.12) <!-- P230 AS389 --> |
+| 10:56 | An admin asks for ideas to go to the Discord channels, and for proofs of concept | (chat, 29.12) <!-- T200 T206 P226 --> |
+| 10:57 | The organizer says there would be B200 GPUs at the AIRI institute | (chat, 29.12) <!-- AS391 --> |
+| 11:00 | A member posts a funding pitch, "DACIC AI", asking 10 million EUR over 2 to 3 years, as a first draft | (chat, 29.12; document) <!-- T209 R197 P233 Q239 --> |
+| 11:01 to 11:13 | The name is debated; some members object to patriotic names | (chat, 29.12) <!-- Q232 PR79 --> |
+| 11:04 | A self-proposed lead for Governance, Legal & Security asks for clarity on the sub-divisions | (chat, 29.12) <!-- T210 Q244 --> |
+| 11:14 to 11:22 | A member announces a prototype SFT dataset quality toolkit and says they intend to give it its own repository | (chat, 29.12) <!-- T214 R201 Q241 --> |
+| 11:18 | A member proposes an operating model: work on GitHub and Discord, WhatsApp for announcements, one lead per domain, short alignment calls | (chat, 29.12) <!-- P236 T215 Q242 --> |
+| 11:27 | A member posts a technical roadmap (PDF), marked as a discussion document | (chat, 29.12; document) <!-- T204 R202 P239 --> |
+| 11:29 | The group is renamed "ARION" | (chat, 29.12) <!-- Q232 PR79 --> |
+| 11:34 | The organizer says only about 95 of about 300 are on the Discord | (chat, 29.12) <!-- AS387 --> |
+| 11:58 to 12:20 | The organizer says there is already a working model, a first result of a member's work | (chat, 29.12) <!-- AS406 R204 --> |
+| 12:15 | An admin's recap is posted again | (chat, 29.12) <!-- T192 --> |
+| 12:39 to 12:40 | The group is renamed "RAI"; the organizer says the name will be agreed on Discord | (chat, 29.12) <!-- Q232 PR79 --> |
+| 12:48 | A self-proposed lead asks Legal, Governance, Safety and Linguistics members to answer in a Discord thread by 30.12, 14:00 | (chat, 29.12) <!-- T211 --> |
+| 13:01 to 13:09 | Building separate proofs of concept now, or agreeing an architecture as a team first, is debated | (chat, 29.12) <!-- Q248 PR77 T230 --> |
+| 13:28 to 13:29 | An admin opens a Discord thread on GPU resources available now, and says no leads are confirmed yet | (chat, 29.12) <!-- T222 R207 --> |
+| 13:41 to 13:42 | A member reports Orange B200 servers at AIRi in Cluj and expects the group can likely benefit; another offers help with an NVIDIA start-up programme application | (chat, 29.12) <!-- AS392 T223 --> |
+| 13:48 to 13:53 | A physical meeting early in the year is proposed; an admin notes it for later | (chat, 29.12) <!-- Q252 T226 --> |
+| 13:56 | A member publishes a Romanian evaluation and AI safety suite, with a leaderboard | (chat, 29.12) <!-- T227 R212 R213 --> |
+| 14:55 | A member offers vendor contacts and says talks need a legal entity | (chat, 29.12) <!-- T224 AS412 --> |
+| 15:53 to 16:30 | A representative of ICI Bucharest is added and says there are HPC and AI Factory access calls and that an entity must apply | (chat, 29.12) <!-- T229 Q254 AS414 R216 --> |
+| 16:04 to 16:23 | Members raise the volume of messages; WhatsApp subgroups are proposed again, and an admin points to the Discord | (chat, 29.12) <!-- Q255 T216 P243 P244 --> |
+| 17:14 | A member posts a public page they made about the initiative | (chat, 29.12) <!-- T233 R219 --> |
+| 17:16 | A member compares tokenizers by tokens per word | (chat, 29.12) <!-- AS416 T232 --> |
+| 17:20 to 17:23 | A member of the interim technical committee asks to move a discussion to the specialised Discord group; the organizer says the main group will soon be read-only | (chat, 29.12) <!-- P226 Q255 --> |
+| 18:10 to 18:11 | An admin sets the main group so only admins can send messages, and gives the reason | (chat, 29.12) <!-- T231 --> |
+| 18:12 | An admin's recap is posted again | (chat, 29.12) <!-- T192 --> |
 
 ## Planned dates
 
 | Date | What | Source | State |
 | --- | --- | --- | --- |
-| Tue 29 Dec | Interim coordinator for each group: open candidacies, then consensus or a quick vote; mandate to 1 March | (framework, 28.12) <!-- T116 P147 --> | Announced by the organizer; not yet due; one self-proposal for interim coordination is in the roles sheet (status Proposed) |
+| Tue 29 Dec | Interim coordinator for each group: open candidacies, then consensus or a quick vote; mandate to 1 March | (framework, 28.12) <!-- T116 P147 --> | Announced by the organizer; no coordinator chosen as of 29.12, 19:54. An admin's recap speaks of a Lead per area to be voted; an admin said none is confirmed yet (chat, 29.12) <!-- P213 Q242 --> |
 | Wed 30 Dec | Tasks shared out in each group | (framework, 28.12) <!-- T122 P152 --> | Announced; not yet due |
+| Wed 30 Dec, 14:00 (time zone not stated) | Legal, Governance, Safety and Linguistics members asked to answer in a Discord thread | (chat, 29.12) <!-- T211 --> | Asked by a self-proposed lead for Governance, Legal & Security |
 | Thu 31 Dec | Roles with nobody in them identified | (framework, 28.12) <!-- T122 --> | Announced; not yet due |
 | Sun 3 Jan | First results gathered | (framework, 28.12) <!-- T122 --> | Announced; not yet due |
-| Mon 4 Jan | First community call, 19:00 to 21:00. End of Sprint 01: one deliverable per group; teams validated; coordinators 'reconfirmed' (the framework's word; nobody is appointed yet) | (chat, 27.12 and 28.12; framework, 28.12) <!-- T20 T122 P122 P192 --> | Call set; agenda open; on 28.12 the creator of the Discord by working group wrote that the 4 January call will cover the vision and the roles (proposal) |
+| Mon 4 Jan | First community call, 19:00 to 21:00. End of Sprint 01: one deliverable per group; teams validated; coordinators 'reconfirmed' (the framework's word; nobody is appointed yet) | (chat, 27.12 and 28.12; framework, 28.12) <!-- T20 T122 P122 P192 --> | Call set; agenda open; an admin's recap says two hours on getting to know each other, vision, roles and next steps; on 28.12 the creator of the Discord by working group wrote that the 4 January call will cover the vision and the roles (proposal) |
+| Mon 4 Jan | First 10 data sources in an open register | (chat, 29.12) <!-- T196 AS378 --> | A member's offer and target; no one else signed up in the chat |
+| Mon 18 Jan | The plan's stop rules for people: with no active lawyer, the evaluation pilot does not start; with no data-rights owner, nothing is collected | (strategy plan, 28.12) <!-- AS381 --> | Proposed; nothing voted |
 | First sprint (by 4 Jan) | Licence and CLA for the Romanian-AI-Initiative organisation | said by its creator (chat, 28.12; public GitHub page) <!-- Q180 A19 T141 --> | Stated for that organisation; not a community plan |
 | Sun 10 Jan | Team formed: every role has a name, a backup and weekly hours | (roles document, 27.12) <!-- T131 P164 --> | Proposed 27.12; outdated as a calendar (see [decisions](decisions.md#14-pace-and-calendar)) |
 | Fri 15 Jan | GitHub working, a written data rule, data source inventory started | (roles document, 27.12) <!-- P164 T104 T133 T135 --> | Proposed 27.12; outdated as a calendar (see [decisions](decisions.md#14-pace-and-calendar)) |
 | Wed 20 Jan | Technical strategy: base model, architecture, tokenizer, evaluation criteria | (roles document, 27.12) <!-- T132 P164 --> | Proposed 27.12; outdated as a calendar (see [decisions](decisions.md#14-pace-and-calendar)); the order is contested (architecture fixed before the resources are known) |
 | Sun 31 Jan | Resource inventory (data, confirmed GPUs, funding, partners); first group deliverables; an EuroHPC application file | (roles document, 27.12) <!-- T22 T133 T134 P164 --> | Proposed 27.12; outdated as a calendar (see [decisions](decisions.md#14-pace-and-calendar)) |
 | Sun 31 Jan | Each member's one personal result | (chat, 27.12) <!-- T27 P35 --> | Asked 27.12; replaced on 28.12 by first deliverables by 4 January (Sprint 01) and own rows in the roles sheet (framework) |
+| Sun 31 Jan | A pilot of 20 evaluation questions on 3 models | (strategy plan, 28.12) <!-- AS379 --> | Proposed; nothing voted |
 | February | A first 100M model trained end to end, as a test of the whole chain | (roles document, 27.12) <!-- T7 P164 --> | Proposed 27.12; outdated as a calendar (see [decisions](decisions.md#14-pace-and-calendar)); a member says 100M is too small |
 | Mon 1 Mar | The self-formed interim committee's proposed term ends and active contributors elect a new one; coordinators re-evaluated | (committee document; framework, 28.12) <!-- T126 T122 P167 --> | Written in both; neither was voted |
+| Mon 1 Mar | Checked questions, data sources with verified licences, a written model plan, and a beneficiary confirming the need | (strategy plan, 28.12) <!-- AS379 T197 --> | Proposed, with stop rules; nothing voted |
 
 ## Model sizes and dates (all proposed, none decided)
 
@@ -107,5 +156,6 @@ Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december
 | Organizer's planning images | 100M in February, 1B March to May, 3B May to July, 10B August to November, public release in December | (chat, 27.12; plan images) <!-- R7 AS292 AS295 --> |
 | Roles document | An earlier roadmap had a public prototype in June 2027. Suggested alignment: 1B public in June, 3B in summer, 10B only with funding | (roles document, 27.12) <!-- P165 T137 --> |
 | Other sizes raised | 2B (a comparison would also show how long a 2B takes), 8B (as a final target); 2B and 10B with the public data each might need (contested); a dense 3B, then a 24A3B mixture-of-experts model (a member's suggestion) | (chat, 28.12) <!-- AS217 T82 Q141 AS358 AS359 --> |
+| Funding pitch | A sovereign model of 30B to 70B parameters, built from an open base | (funding pitch, 29.12) <!-- AS395 AS396 --> |
 
 The date of the first public model is marked in the roles document as still to be aligned. <!-- T137 -->

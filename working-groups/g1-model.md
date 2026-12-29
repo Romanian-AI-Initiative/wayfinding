@@ -9,20 +9,23 @@ In the roles document of 27.12, which is a proposal, G1 chooses the base model f
 
 **New here?** [How to help now](#how-to-help-now) · [Where to talk](#where-to-talk)
 
-Draft, as of 28.12.2026 (evening). Everything here is provisional. RAI is in formation. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation. Sources are in brackets.
 
 ## Status
 
-- **People:** sheet department 02 lists 6 people; 3 of their 8 allocations are marked "confirmed" in the draft sheet (self-claimed; nobody is appointed) (roles sheet, 28.12 evening).
-- **Coordinator:** nobody appointed. The 27.12 roles document proposed one, to be confirmed (roles document, 27.12). The draft sheet now lists one self-proposed co-lead in department 02 (roles sheet, 28.12 evening). No candidacy for G1 coordinator was seen in the chat up to 28.12. <!-- T116 -->
-- **Interim coordinators:** to be chosen on 29.12: open candidacies, then consensus or a quick vote (framework, 28.12; proposed). A later agenda proposal lists it for 4 January (chat, 28.12). <!-- P147 T116 T124 P181 T147 -->
-- **Roles in the sheet that fit this group:** pre-training engineer, AI model researcher, academic researcher (also under department 05), fine-tuning engineer (under departments 02 and 06), post-training and alignment specialist; all except AI model researcher are marked "proposed"; all are self-claimed drafts (roles sheet, 28.12 evening).
-- The sheet counts 1 needed place for every role, as a placeholder until the real need is entered (roles sheet, 28.12 evening).
+- **People:** sheet department 02 lists about 8 people; 3 of their allocations are marked "confirmed" in the draft sheet (self-claimed; nobody is appointed) (roles sheet, 29.12).
+- **Coordinator:** nobody appointed. The 27.12 roles document proposed one, to be confirmed (roles document, 27.12). The draft sheet lists no lead or co-lead for department 02 (roles sheet, 29.12). No candidacy for G1 coordinator was seen in the chat up to 29.12, 19:54. <!-- T116 -->
+- **Interim coordinators and leads:** the framework of 28.12 proposed choosing interim coordinators on 29.12, and none was chosen in the chat by then. An admin's recap says each development area and fundraising needs a Lead, to be voted on merit, and that own initiative often wins; on 29.12 an admin said no leads are confirmed yet. A later agenda proposal lists coordinators for 4 January (framework, 28.12; chat, 28 and 29.12). <!-- P147 T116 T124 P181 T147 P213 Q242 AS375 T193 -->
+- **Roles in the sheet that fit this group:** pre-training engineer, AI model researcher, academic researcher (also under department 05), fine-tuning engineer (under departments 02 and 06), post-training and alignment specialist; apart from some AI model researcher entries marked "confirmed", they are marked "proposed"; all are self-claimed drafts (roles sheet, 29.12).
+- The sheet counts 1 needed place for every role, as a placeholder until the real need is entered (roles sheet, 29.12).
 - **Who decides (proposed):** in the roles document, central coordination answers for choosing the model and architecture; G1 does the work; G2, G3, G4 and G6 are consulted. State: proposed; the decision table as a whole is contested (roles document, 27.12). <!-- R37 P158 -->
+- **Vision, as the organizer stated it (29.12, 10:50):** a generalist, high-performing, multilingual model capable of complex reasoning, programming and agentic systems, competitive internationally and under its builders' own technological control. It is to be reached in stages (start small, experiment with existing models, build infrastructure progressively), with strategy, architecture, data, compute and evaluation set by the teams on solid arguments and experimental results. Separately, in the discussion about the name, an admin said that patriotism started the initiative and the direction is global. A statement, not a vote (chat, 29.12). <!-- P230 AS389 -->
+- **Work members reported (29.12),** claims, not checked by us: a member's repository, posted in the group, whose description calls it a Romanian LLM data pipeline, tokenizer, training and evaluation, with a strategy document and pretraining experiments; the member said they had trained a BPE tokenizer from scratch. Another member posted their own suite, with from-scratch pretraining experiments and a 300M base checkpoint. A member also posted a results table for a 150M-parameter model trained on about 3B tokens, with notes that it beats Neurograf-1.5B on English, code and maths and is on target on Romanian; the table does not name its metric. The organizer said there is already a working model, and asked for the strategy in the first repository to be recalculated for B200 GPUs (chat, 29.12). <!-- R116 R204 R212 AS405 AS406 AS410 T207 T227 -->
 
 ## Deliverables
 
 - By 4 January (Sprint 01): a technical proposal on the model architecture. No proposal was reported in the chat up to 28.12; a member said they had started an architecture discussion on Discord, and later on 28.12 a member started one on each decision and the options by model purpose (chat, 28.12). <!-- T89 AS242 T149 T182 -->
+- In members' documents (drafts or proposals, nothing voted; not public): a strategy plan keeps two roads open (a small model from zero, or an open model trained further) and targets, by 1 March, one written model plan with architecture, size, compute and cost, based on evaluation results; a technical roadmap runs model development (architecture, data, training) in parallel with evaluation and use, in six stages without dates (strategy plan, 28.12; technical roadmap, 29.12). <!-- P219 P227 P239 R192 R202 T197 T204 -->
 
 **Later**
 
@@ -36,7 +39,8 @@ These dates come from the roles document of 27.12. As a calendar they are outdat
 
 Open or partly answered first.
 
-- **Open.** What is the model for (code in Romanian, translation, cultural meaning, which users)? Asked on 28.12 with no direct answer (chat, 28.12). <!-- Q218 AS360 -->
+- **Partly.** What is the model for (code in Romanian, translation, cultural meaning, which users)? Asked on 28.12; on 29.12 the organizer stated a generalist, multilingual direction (see [Status](#status)). A member also raised non-Romanian speakers using the model to communicate with Romanians, a use they said is being ignored (chat, 28 and 29.12). <!-- Q218 AS360 Q236 P230 AS418 -->
+- **Open.** Should the model group agree on one architecture before anyone builds, or each build proofs of concept and choose later? Contested (chat, 29.12). <!-- Q248 -->
 - **Open.** Are the public corpora enough to train from scratch? Contested: one member said so for 2B and 10B, another that they are not; the first then meant only what scaling laws need (chat, 28.12). <!-- Q217 AS358 AS361 -->
 - **Open.** Does training on Romanian alone work? Contested (chat, 28.12). <!-- Q222 AS366 -->
 - **Open.** Is Neurograf's teacher model outdated, and would a newer open model do better? Contested (chat, 28.12). <!-- Q219 AS362 AS363 -->
@@ -82,6 +86,7 @@ Open or partly answered first.
   - State: supported as the quick track, contested as the main aim.
   - For: a working example with public use.
   - Against: it had large funding, and it is an adapted model.
+  - On 29.12 a member's funding draft also starts from an open model (Mistral and Qwen are its examples) by continued pretraining; a draft, not agreed. <!-- R197 AS396 -->
 - **Niche models** of 16B to 30B, very specialised (chat, 27.12). <!-- P23 AS42 T14 -->
   - State: no reaction.
   - For: less competition, more likely to be noticed.
@@ -104,9 +109,17 @@ Open or partly answered first.
   - For: seen as the best size for a small but capable model.
 - **10B dense model** ("RAI-10B"): own Romanian tokenizer, 8K context extendable to 32K, GQA, RoPE, RMSNorm and SwiGLU (plan images, 27.12). <!-- AS296 AS297 AS298 AS299 AS292 -->
   - State: a first proposal in the organizer's planning images (27.12); contested by the other sizes and by the line that experiments should decide.
+- **30 to 70B**, the model size a member's funding draft budgets compute for (document posted in the chat, 29.12). <!-- AS395 R197 -->
+  - State: a draft, not agreed.
 
 ### How to choose the architecture
 
+- **Proofs of concept first, or an agreed architecture first** (chat, 29.12). <!-- P237 P238 AS402 Q248 T206 T230 -->
+  - State: contested.
+  - For proofs of concept first: an admin and a member said to build many and sort them later; acting teaches what is worth doing; large companies test competing architectures.
+  - For agreeing first: a member said most of the model group do not know what is being built; members said resources and direction are not yet known, so separate work may lose time and compute.
+- **Target hardware first:** define the hardware expected in 2027 to 2030, study existing architectures, validate at small scale and scale what works, judging a model by what it delivers against cost, energy, memory and compute time (chat, 29.12). <!-- P245 AS407 T219 -->
+  - State: proposed by a member; no direct reply.
 - **Criteria first, then a small comparison on the same data and tests** (chat, 27.12 and 28.12). <!-- P93 AS217 AS228 AS236 AS255 Q135 Q142 Q144 -->
   - State: the organizer says size, architecture and training strategy will be set by experiments. A member proposed comparing a small Neurograf checkpoint, an Olmo 1B and own variants from 100M.
 - **Small ablation studies of known components** (SwiGLU, RoPE or PoPE, YaRN, cache compression, delta attention), keeping it current and safe to scale rather than research-heavy (chat, 28.12). <!-- P108 AS230 AS237 T86 Q140 -->
@@ -144,12 +157,15 @@ Open or partly answered first.
 - The basic route (from zero, fine-tune, or build on a Romanian model) is still argued (chat, 28.12). <!-- PR2 -->
 - No agreement on model size, starting with whether 100M is worth training (chat, 28.12). <!-- PR40 -->
 - No agreed use case or problem the model should solve (chat, 28.12). <!-- PR12 PR14 AS37 P15 P185 -->
+- Building separately or agreeing one architecture first is contested (chat, 29.12). <!-- PR77 -->
 - Few members are known to have trained a model end to end (chat, 28.12). <!-- PR5 -->
 - A base or architecture could be picked without a fair comparison; the organizer has since said evidence will decide (chat, 28.12). <!-- PR38 -->
 - Contact with the OpenLLM-Ro and LLMic teams is not reported, so work may be done twice (chat, 28.12). <!-- PR9 AS282 P31 -->
 
 ## Resources
 
+- A member's repository with tokenizers, a strategy document and pretraining experiments, posted in the group; not linked here (chat, 29.12). <!-- R116 -->
+- A member's repository (Apache 2.0) with tokenizer and from-scratch pretraining experiments and a 300M base checkpoint, besides an [evaluation suite](g4-evaluation.md), posted in the group; not linked here (chat, 29.12). <!-- R212 -->
 - [Neurograf](https://huggingface.co/Neurograf): Romanian models trained from zero, tokenizer, pipelines. A pipeline diagram of the project, shared on 28.12: RoSfera corpus of about 630 GB; an 80k BPE tokenizer; pretraining on 131B tokens; base models of 160M, 560M, 1.5B, 3.2B and 6B; two embedding models (160M and 560M); SFT on about 500k synthetic instructions; about 10 ZettaFLOP over 3 months, on two servers with 4 and 8 H100 GPUs; a stage 2 that translates FineWeb-Edu into Romanian with the 6B model, for 350 to 400B more tokens (in progress, first 35 GB released) (chat, 27.12 and 28.12). <!-- R29 R68 R156 AS100 AS349 R171 -->
 - LLMic (Politehnica Bucharest): 3B bilingual Romanian and English model (chat, 27.12; no link shared). <!-- R23 -->
 - [OpenLLM-Ro](https://huggingface.co/OpenLLM-Ro): Romanian versions of open models, for example [RoLlama3.1-8b-Instruct](https://huggingface.co/OpenLLM-Ro/RoLlama3.1-8b-Instruct) (chat, 27.12). <!-- R22 R30 AS31 AS172 AS173 AS82 -->
@@ -165,12 +181,13 @@ Open or partly answered first.
 ## Skills wanted
 
 - Pre-training from zero, and someone who has taken part in distributed training of a large model (chat, 27.12). <!-- AS301 AS18 Q34 P29 T23 -->
-- Post-training and alignment (SFT, DPO): a role to cover in the 27.12 roles document; in the draft sheet one person is now self-proposed for it (roles document, 27.12; roles sheet).
+- Post-training and alignment (SFT, DPO): a role to cover in the 27.12 roles document; in the draft sheet two people are self-proposed for it (roles document, 27.12; roles sheet, 29.12).
 - Offered on 28.12 by a new member: help with architecture, data and evaluation, with experience from very small CPU-only experiments (chat, 28.12). <!-- T180 AS353 -->
+- Offered on 29.12: help with G1 and G3, among other groups, by a member who works on GPU infrastructure, inference optimisation and training pipelines (chat, 29.12). <!-- T227 -->
 
 ## Where to talk
 
-- Discord by working group: https://discord.gg/kBUnDrbmE9, forum #g1; on 28.12 its creator pointed the architecture discussion from the main chat to a G1 thread there. For the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by the group. (chat, 28.12) <!-- R153 R160 T149 -->
+- Discord by working group: https://discord.gg/kBUnDrbmE9, channel #g1 (`g1-model-si-pre-training`); on 28.12 its creator pointed the architecture discussion from the main chat to a G1 thread there. For the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by a group vote. An admin's recap names it for targeted communication, and the main group has been admins-only since 29.12, with other discussion pointed to Discord. (chat, 28 and 29.12) <!-- R153 R160 T149 T192 T231 -->
 - Comparing technical solutions and coordinating first experiments are named tasks of the self-formed interim technical committee (a list, not elected), provisional until 1 March 2027 (committee document) and still accepts new members (chat, 28.12). <!-- T125 P167 Q190 -->
 - How to join a group at all: [index](README.md).
 

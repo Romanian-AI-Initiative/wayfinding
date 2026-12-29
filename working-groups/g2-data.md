@@ -9,17 +9,22 @@ G2 collects, cleans and deduplicates Romanian text and builds the tokenizer (rol
 
 **New here?** [How to help now](#how-to-help-now) · [Where to talk](#where-to-talk)
 
-Draft, as of 28.12.2026 (evening). Everything here is provisional. RAI is in formation. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation. Sources are in brackets.
 
 ## Status
 
-- **People:** sheet department 03 lists 4 people; 1 allocation is marked "confirmed" in the draft sheet (self-claimed; nobody is appointed) (roles sheet, 28.12 evening).
-- **Coordinator:** no lead listed in the draft sheet (roles sheet, 28.12 evening). The 27.12 roles document proposed one, to be confirmed (roles document, 27.12). No candidacy seen in the chat or the sheet (chat, 28.12; roles sheet, 28.12 evening). <!-- T116 -->
-- **Interim coordinators:** to be chosen on 29.12: open candidacies, then consensus or a quick vote (framework, 28.12; proposed). A later agenda proposal lists it for 4 January (chat, 28.12). <!-- P147 T116 T124 P181 T147 -->
+- **People:** sheet department 03 lists about 7 people; 1 allocation is marked "confirmed" in the draft sheet (self-claimed; nobody is appointed) (roles sheet, 29.12).
+- **Coordinator:** no lead listed in the draft sheet (roles sheet, 29.12). The 27.12 roles document proposed one, to be confirmed (roles document, 27.12). No candidacy seen in the chat or the sheet up to 29.12, 19:54. <!-- T116 -->
+- **Interim coordinators and leads:** the framework of 28.12 proposed choosing interim coordinators on 29.12, and none was chosen in the chat by then. An admin's recap says each development area and fundraising needs a Lead, to be voted on merit, and that own initiative often wins; on 29.12 an admin said no leads are confirmed yet. A later agenda proposal lists coordinators for 4 January (framework, 28.12; chat, 28 and 29.12). <!-- P147 T116 T124 P181 T147 P213 Q242 AS375 T193 -->
 - **Who decides (proposed):** in the roles document, G2 answers for and carries out accepting a dataset; G1, G4 and G6 are consulted. State: proposed; the decision table as a whole is contested (roles document, 27.12). <!-- R37 P158 -->
-- **Roles in the sheet:** data and tokenizer engineer, NLP specialist (also under department 05), language specialist, computational linguist. Of the 4 active allocations, 1 is marked "confirmed", 2 "proposed" and 1 "to be confirmed" (all self-claimed drafts) (roles sheet, 28.12 evening).
-- A member reported working on a tokenizer (chat, 28.12). <!-- T145 -->
-- **Open roles:** none among this department's four roles in the sheet. The sheet counts 1 needed place for every role, as a placeholder, so this does not mean the group is full (roles sheet, 28.12 evening).
+- **Roles in the sheet:** data and tokenizer engineer, NLP specialist (also under department 05), language specialist, computational linguist. Most active allocations are marked "proposed", with one "confirmed" and one "to be confirmed" (all self-claimed drafts) (roles sheet, 29.12).
+- **Work members reported or published (29.12),** claims, not checked by us: <!-- T145 -->
+  - a [tokenizer comparison demo](https://huggingface.co/spaces/rai-llm/rai-tokenizer-demo) on Hugging Face, which compares Romanian tokenizers and shows token counts; <!-- R191 -->
+  - a member's repository, posted in the group, whose description calls it a Romanian LLM data pipeline, tokenizer, training and evaluation; the member said they had trained a BPE tokenizer from scratch; <!-- R116 Q249 -->
+  - tokenizer experiments another member posted in the group; <!-- R212 AS410 -->
+  - a SuperBPE tokenizer a member trained on an RTX 3090, starting from an existing one; <!-- R206 -->
+  - a prototype SFT dataset quality toolkit (v0.1.1, 46 automated tests passing, a separate technical check still to come, per its author), which checks structure, exact duplicates, Unicode and diacritics, and overlap between training and evaluation data; its author said they intend to prepare a dedicated repository, `sft-quality-toolkit`, in the organisation. <!-- R201 AS399 T214 Q241 -->
+- **Open roles:** none among this department's four roles in the sheet. The sheet counts 1 needed place for every role, as a placeholder, so this does not mean the group is full (roles sheet, 29.12).
 
 ## Deliverables
 
@@ -30,6 +35,7 @@ Draft, as of 28.12.2026 (evening). Everything here is provisional. RAI is in for
 - By 15 January: the inventory of sources has started (roles document, 27.12; proposed). <!-- AS285 -->
 - By 20 January, with G1 and G4: the technical strategy (base model, architecture, tokenizer, evaluation criteria) (roles document, 27.12; proposed). <!-- T132 -->
 - By 31 January: a list of sources with the licence of each, a first pipeline, and a test of the tokenizer on Romanian (roles document, 27.12; proposed). <!-- T133 AS288 -->
+- In a member's strategy plan, the data and language pillar shared with [G6](g6-language-legal.md) (a proposal, nothing voted; not public): by 1 March, 10 sources in a register, each with its licence, origin and who checked it; without a person responsible for rights and data by 18 January, nothing is collected; no personal data, and no source without a clear licence; the person is "to be chosen" (strategy plan, 28.12). <!-- P219 AS379 AS381 R192 T197 -->
 
 These dates come from the roles document of 27.12 and are outdated as a calendar; see [decisions, item 14](../decisions.md#14-pace-and-calendar). <!-- P164 -->
 
@@ -37,6 +43,8 @@ These dates come from the roles document of 27.12 and are outdated as a calendar
 
 Open or partly answered first.
 
+- **Open.** Who takes the data side and the legal side of a proposed open register of data sources? No one signed up in the chat (chat, 29.12). <!-- Q233 -->
+- **Partly.** Is it worth training a tokenizer from scratch? One member trained a SuperBPE tokenizer starting from an existing one, another trained a BPE tokenizer from scratch, and a third suggested looking at the tokenizer of salamandra-2b (Barcelona Supercomputing Center) (chat, 29.12). <!-- Q249 T232 -->
 - **Open.** What licence does the RoSfera corpus have, and could RAI use it? (chat, 27.12) <!-- Q94 -->
 - **Open.** Are the Neurograf experiment's datasets useful, and what lessons came out of it? (chat, 27.12) <!-- Q96 -->
 - **Open.** Which licence, and which contributor agreement (CLA)? Said to be set in the first sprint. Shared with G6 (chat, 28.12). <!-- Q180 -->
@@ -59,6 +67,7 @@ Open or partly answered first.
 
 **Sources**
 
+- **An open register of data sources** in the community's GitHub: for each source, its origin, licence, personal data, right of use and who checked it; an AI drafts the entry and a person approves it; the first 10 sources by 4 January. Its proposer is looking for one person for data and one for legal matters. State: proposed by a member; no one signed up in the chat (chat, 29.12). <!-- P218 T196 R190 AS378 Q233 -->
 - **Translate large English corpora** (FineWeb-EDU, FineMath) into Romanian. State: contested as a RAI route. Neurograf's pipeline diagram (posted in the chat, 28.12) shows a stage 2 that translates FineWeb-Edu into Romanian with its 6B model, for 350 to 400B more tokens (in progress, first 35 GB released). For: organic Romanian text is too little. Against: translation errors spread into the corpus, paid translation is very costly (one estimate is about 5 million EUR for FineWeb-EDU), and some providers forbid training on their output (chat, 27.12). <!-- T35 AS77 AS89 AS91 AS90 AS125 P64 AS349 R177 -->
 - **Which translator.** An own Romanian model (one existing project used its own), an open translation model, or a paid service. State: open. Against open models: they made edge-case errors in Romanian, per one member. Against paid services: too costly, and some providers' terms forbid training on their output (chat, 27.12). Later: gpt-oss-120B was reported as tested best at Romanian, with a permissive licence, and Gemma 4 27B as making systematic errors; another member holds newer open models are much better. State: contested (chat, 28.12). <!-- AS81 AS78 R49 R57 AS363 Q219 R179 -->
 - **Reuse Neurograf's corpus, pipelines and tokenizer,** or build our own. State: proposed, supported by one member; contested (the organizer said the aim is real model-building skill, not repackaging an existing model). For: saves building them. Against: licences need to be checked; one member said there is no choice without a comparison (chat, 27.12 and 28.12). <!-- P97 AS74 AS205 -->
@@ -72,11 +81,13 @@ Open or partly answered first.
 
 **Tokenizer**
 
+- **A quick tokenizer comparison by a member** (tokens per word, same Romanian corpus, without converting ş/ţ to ș/ț): salamandra-2b 1.623, against 1.345 for bpe-64k-ro70 and 1.281 for bpe-96k-ro70; the member read it as about 20% better compression for the latter two, with a vocabulary 3 to 4 times smaller. State: a quick test, not checked by us (chat, 29.12). <!-- AS416 T232 R218 -->
 - **Own BPE tokenizer** tuned for Romanian, 64k to 128k vocabulary. State: in the organizer's AI-drafted planning images; contested, as SuperBPE needed fewer tokens on a sample (chat, 27.12). <!-- AS298 -->
 - **SuperBPE** (tokens can span several words). State: supported by two members. For: fewer tokens and a more compact vocabulary, helps scaling. Against: nothing said (chat, 27.12). <!-- AS204 AS207 -->
 
 **SFT corpus**
 
+- **A dataset quality toolkit** for the SFT pilot (prototype, see [Status](#status)); its author offered to adapt it to the pilot's requirements and asked where to put it for review; an admin said to open repositories as needed (chat, 29.12). <!-- R201 T214 Q241 P237 -->
 - **Members write conversations by hand:** pilot of 20 examples per person with a short writing guide, quality check, then towards 200. State: supported; the organizer listed an SFT pilot in Sprint 01 (under G6). For: no organic Romanian set is known to exist, and it is seen as the biggest bottleneck. Against: smaller models need far more examples; Neurograf's SFT used about 500k synthetic instructions (its pipeline diagram, 28.12) (chat, 27.12 and 28.12). <!-- P98 P100 T73 AS209 AS213 AS349 -->
 - **Crowdsourced native corpus:** each member writes about 100 user/assistant examples from their own field. State: proposed; one member welcomed it and asked first for a common format, quality criteria and a reproducible evaluation method. For: a large native set across many fields (one member's estimate). Against: nothing said yet (chat, 28.12). <!-- T169 P193 AS338 P195 -->
 - **How many examples.** For few, good ones: a 2023 study had good results with 1,000. Against: that works on very large base models; Neurograf's SFT used about 500k synthetic instructions (its pipeline diagram, 28.12) (chat, 28.12). <!-- AS219 AS224 AS210 R125 AS349 -->
@@ -112,7 +123,7 @@ Open or partly answered first.
 - Translating to fill the gap adds errors, costs a lot and can break a provider's terms (chat, 27.12). <!-- PR20 -->
 - Licence and origin of existing and translated corpora are not established (chat, 27.12). <!-- PR28 -->
 - No hand-written Romanian conversation data yet (chat, 27.12 and 28.12). <!-- PR37 -->
-- Licences and text rights had no lawyer to own them; a member offered legal help on 28.12 (chat, 28.12). <!-- PR10 T156 -->
+- Licences and text rights had no lawyer to own them; a member offered legal help on 28.12, and on 29.12 a member proposed themselves as lead of Governance, Legal & Security (self-proposed) (chat, 28 and 29.12). <!-- PR10 T156 T210 -->
 - SFT is described as the hard part: the SFT data of existing Romanian models is synthetic or translated, which a member says spoils expression; native, human-written Romanian SFT data is missing. State: recurring (chat, 28.12). <!-- PR63 AS339 -->
 - Little Romanian STEM or educational text online (a member's claim). State: raised (chat, 28.12). <!-- PR65 -->
 - Books and courses raise copyright questions and need OCR. State: raised (chat, 28.12). <!-- PR66 -->
@@ -121,6 +132,9 @@ Open or partly answered first.
 
 Members' descriptions; licences mostly unchecked.
 
+- [Tokenizer comparison demo](https://huggingface.co/spaces/rai-llm/rai-tokenizer-demo) (chat, 29.12). <!-- R191 -->
+- Two members' repositories with tokenizer work, posted in the group; not linked here (chat, 29.12). <!-- R116 R212 -->
+- [salamandra-2b](https://huggingface.co/BSC-LT/salamandra-2b), a Barcelona Supercomputing Center model, suggested for its tokenizer; licence not checked (chat, 29.12). <!-- R218 -->
 - Datasets of the NLP team at UPB (ReaderBench): https://huggingface.co/readerbench/datasets#repos (chat, 28.12). <!-- R135 AS246 -->
 - OpenLLM-Ro on Hugging Face (its models, datasets and benchmarks): https://huggingface.co/OpenLLM-Ro (chat, 27.12). <!-- R22 AS174 -->
 - Neurograf on Hugging Face (its models and artefacts): https://huggingface.co/Neurograf ; a pipeline diagram of the project, shared on 28.12, shows an 80k BPE tokenizer and the RoSfera corpus (about 630 GB, diacritics repaired, which its paper narrows to converting cedilla letters, curriculum weighting) (chat, 27.12 and 28.12). <!-- R29 R45 R48 R68 AS349 R171 AS370 -->
@@ -144,8 +158,8 @@ Members' descriptions; licences mostly unchecked.
 
 ## Where to talk
 
-- Discord, [forum #g2, server by working group](https://discord.gg/kBUnDrbmE9), pinned in the main group (chat, 28.12). <!-- R153 -->
-- The data rule and licences sit with G6 (roles document, 27.12): also forum #g6 (chat, 28.12). <!-- T135 -->
+- Discord, [channel #g2, server by working group](https://discord.gg/kBUnDrbmE9) (`g2-date-si-tokenizer`), pinned in the main group. State: in use; not chosen by a group vote. An admin's recap names it for targeted communication, and the main group has been admins-only since 29.12, with other discussion pointed to Discord (chat, 28 and 29.12). <!-- R153 T192 T231 -->
+- The data rule and licences sit with G6 (roles document, 27.12): also channel #g6 (chat, 28.12). <!-- T135 -->
 - How to join a group at all: [index](README.md).
 
 ## How to help now
@@ -153,3 +167,4 @@ Members' descriptions; licences mostly unchecked.
 - Inventory data sources, with the licence of each (roles document, 27.12; proposed). <!-- T133 -->
 - Take part in the SFT pilot if it goes ahead: a short writing guide first, then 20 hand-written examples per person, with no text copied from AI (chat, 28.12; proposed; the organizer listed the SFT pilot under G6 in Sprint 01). <!-- P100 P101 T78 -->
 - Test a tokenizer on Romanian (roles document, 27.12; proposed). <!-- T133 -->
+- The proposed open register of data sources is looking for one person for data and one for legal matters (chat, 29.12). <!-- Q233 T196 -->

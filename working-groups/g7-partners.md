@@ -11,14 +11,14 @@ This group looks after universities, existing Romanian teams, companies, grants 
 
 **New here?** [Where to talk](#where-to-talk)
 
-Draft, as of 28.12.2026 (evening). Everything here is provisional. RAI is in formation. No partnership or funding is confirmed. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation. No partnership or funding is confirmed. Sources are in brackets.
 
 ## Status
 
-- **People:** department 08 lists 5 people; one allocation is marked "confirmed" in the draft sheet (self-claimed; nobody is appointed). One person can appear in several places. (roles sheet, 28.12 evening) <!-- departamente tsv; roluri tsv; alocari tsv -->
-- **Coordinator:** the draft sheet lists a self-proposed lead for department 08. The roles document of 27.12 proposed the organizer as interim G7 coordinator. Both are drafts; nobody is appointed. (roles sheet, 28.12 evening; roles document, 27.12) <!-- alocari tsv; P34 T95 -->
-- **Interim coordinators:** to be chosen on 29.12: open candidacies, then consensus or a quick vote (framework, 28.12; proposed). A later agenda proposal lists it for 4 January (chat, 28.12). <!-- P147 T116 T124 P181 T147 -->
-- **Roles open:** none of the partnership, funding or communication roles is marked open. "Seats needed" is 1 everywhere as a placeholder. The sheet's skills tab marks funding as not confirmed. (roles sheet, 28.12 evening) <!-- roluri tsv; competente tsv -->
+- **People:** department 08 lists about 5 people; one allocation is marked "confirmed" in the draft sheet (self-claimed; nobody is appointed). One person can appear in several places. (roles sheet, 29.12) <!-- departamente tsv; roluri tsv; alocari tsv -->
+- **Coordinator:** the draft sheet lists a self-proposed lead for department 08. The roles document of 27.12 proposed the organizer as interim G7 coordinator. Both are drafts; nobody is appointed. (roles sheet, 29.12; roles document, 27.12) <!-- alocari tsv; P34 T95 -->
+- **Interim coordinators and leads:** the framework of 28.12 proposed choosing interim coordinators on 29.12, and none was chosen in the chat by then. An admin's recap says each development area and fundraising needs a Lead, to be voted on merit, and that own initiative often wins; on 29.12 an admin said no leads are confirmed yet. A later agenda proposal lists coordinators for 4 January (framework, 28.12; chat, 28 and 29.12). <!-- P147 T116 T124 P181 T147 P213 Q242 AS375 T193 -->
+- **Roles open:** none of the partnership, funding or communication roles is marked open. "Seats needed" is 1 everywhere as a placeholder. The sheet's skills tab marks funding as not confirmed. (roles sheet, 29.12) <!-- roluri tsv; competente tsv -->
 - **Who decides (proposed):** in the roles document, central coordination answers for partnerships and funding, and G7 does the work. State: proposed; its decision table as a whole is contested. (roles document, 27.12) <!-- R37 P158 -->
 
 ## Deliverables
@@ -38,7 +38,9 @@ These dates come from the roles document of 27.12. The sprint calendar has repla
 
 Open or partly answered first.
 
-- **Open.** What is the project's financial model? (chat, 27.12) <!-- Q69 -->
+- **Open.** What is the project's financial model? A member's draft (29.12) proposes state funding and a pay-per-use service for institutions; not agreed. (chat, 27 and 29.12) <!-- Q69 -->
+- **Partly.** What should the project and its models be called? The group was renamed "ARION" for about an hour on 29.12, then "RAI" again; the organizer said to agree on Discord and then decide. See [Name and branding](#name-and-branding). (chat, 29.12) <!-- Q232 PR79 -->
+- **Open.** When, and in whose name, to approach the state? One member said to wait, as a precaution, and to name a lead for government relations first. (chat, 29.12) <!-- Q239 AS398 T217 -->
 - **Open.** Is there room for non-developer profiles, such as search visibility or communication? No direct answer. (chat, 27.12) <!-- Q65 -->
 - **Partly.** Has anyone talked to the OpenLLM-Ro and LLMic teams? The plan is to build on their work and invite them; no contact reported. (chat, 27 to 28.12) <!-- Q18 -->
 - **Partly.** Are any OpenLLM-Ro authors part of the group? Not answered. (chat, 27.12) <!-- Q97 R106 -->
@@ -60,12 +62,14 @@ Open or partly answered first.
 - Private money first. For: less bureaucracy; other AI firms were said not to have gone to government first. Against: no private capital confirmed; a comparable Bulgarian institute had large public and company funding. State: contested. (chat, 27 to 28.12) <!-- P5 AS14 AS15 AS252 -->
 - Grants and public compute programmes (EuroHPC and others). State: discussed as part of the plan; no application or applicant chosen. (chat, 27 to 28.12) <!-- T22 AS52 -->
 - On the evening of 28.12 a member offered help raising capital (a fund for GPUs) alongside commercial GPU offers, and another offered experience with European and national funding programmes. State: offered; nothing confirmed. (chat, 28.12) <!-- T167 T164 PR61 P191 -->
+- **A member's funding draft, "DACIC AI"** (29.12; not public): asks for 10 million EUR over 2 to 3 years, released in tranches on measurable results, for a sovereign Romanian model hosted in Romania and served to institutions, starting from an open model; it lists national and EU sources to add (none confirmed) and calls its figures indicative. Posted as a first draft to send to the Government and the Presidential Administration. Members reacted against the name, one said to wait before approaching the state, and an admin asked to post it on Discord. State: a draft, not agreed; no sending reported in the chat. <!-- P233 T209 Q239 AS395 AS396 AS398 R197 R198 -->
 
 ### Who would pay (contested)
 
 - Customers first: find a few clients who say what they would pay for, then build the model, possibly trained mostly in English with special Romanian abilities (law, public administration, tax documents, text without diacritics). For: long-term costs need clients; control and data staying with the client is what sells. Against: see the next two points. State: contested. (chat, 28.12) <!-- P170 AS316 AS317 -->
 - An academic effort that may grow a local ecosystem for specific Romanian problems; members also gain colleagues and possible ventures. State: said in reply. (chat, 28.12) <!-- PR45 PR47 -->
 - Fully open, traction and visibility rather than business. State: a member's position. (chat, 28.12) <!-- AS320 AS321 -->
+- **Find a beneficiary first** (a member's strategy plan, a proposal, nothing voted): by 1 March, one beneficiary who describes the problem and agrees to test; a first proposed talk with Just.AI, whose public consultation is said to close on 21 January; no promise of unconfirmed funding or partners, and speak in the group's name only with its agreement. State: proposed. (strategy plan, 28.12) <!-- P219 P221 AS382 Q260 R193 -->
 - A broader ecosystem: a mostly English main model plus Romanian specialised models, APIs and agents, to compete beyond the Romanian market. State: no reaction. (chat, 28.12) <!-- P171 -->
 
 ### Existing Romanian work
@@ -78,6 +82,11 @@ Open or partly answered first.
 ### Partner mix and rules
 
 - Mix universities, research institutes and private partners; Politehnica Bucharest and ICI named as already in RO AI Factory. State: supported. (chat, 27 to 28.12) <!-- P67 AS131 AS132 T53 R16 -->
+- **EuroHPC grants through ICI Bucharest:** a representative joined the group to help; they said there are several HPC access calls and that an entity has to apply. See [G3](g3-compute.md). State: they said they intend to send information. (chat, 29.12) <!-- R216 R217 AS414 T229 -->
+- **Vendor contacts:** a member offered direct contacts at NVIDIA and Intel, which, they said, need a legal entity (an NGO, as they see it) for the talks. State: offered. (chat, 29.12) <!-- AS412 T224 R215 -->
+- **Routes through China (proposed):** a member offered to ask Huawei; another said they had sent a proposal to China for GPU access through the Romania-China Chamber of Commerce. Others raised EU-level concerns. State: not settled. (chat, 29.12) <!-- P248 AS411 Q251 PR82 T225 T228 -->
+- A member suggested talking with Perplexity.ai about taking the model. State: no follow-up. (chat, 29.12) <!-- T198 AS383 R194 -->
+- **A separate channel for money talks** with executives, investors and institutions was asked for; an admin pointed to separate places for funding discussions. (chat, 29.12) <!-- P246 T219 -->
 - A partner that also sells compute may give information but does not alone pick the supplier. State: no reaction. (roles document, 27.12) <!-- P162 T139 AS280 -->
 
 ### Communication
@@ -86,8 +95,16 @@ Open or partly answered first.
 - A short video by the founders, and later a public one, to build trust. State: supported. (chat, 27.12) <!-- P42 T52 -->
 - A short document answering the main questions about the initiative. State: asked; no follow-up in the chat. (chat, 27.12) <!-- T46 -->
 - A presentation web page. State: proposed. (roles document, 27.12) <!-- T136 -->
+- A member made a public page about the initiative from information gathered in the group; it was not set up by the group. State: made by a member. (chat, 29.12) <!-- R219 T233 -->
 - A channel for services, requests, offers and collaboration. State: done, on the Discord by working group. (chat, 28.12) <!-- P174 T143 -->
 - Share important items in English as well as Romanian. State: supported; no rule. (chat, 27 to 28.12) <!-- P73 T62 -->
+
+### Name and branding
+
+- Names discussed on 29.12: "ARION" (the group's name for about an hour), "RAI", "RoAI" and others. Concerns raised: RAI is also the Italian public broadcaster, patriotic overtones, how a name sounds abroad, and trademarks; some held that the fields differ, or that the name can wait. The organizer said to agree on Discord. State: not settled. (chat, 29.12) <!-- Q232 PR79 AS408 P234 -->
+- Collect name proposals with their reasons, vote and buy a domain. State: proposed; partly supported. (chat, 29.12) <!-- P234 T213 -->
+- Settle branding later, and put data sovereignty and a strategy with AI governance, apart from politics, first. State: proposed by a member. (chat, 29.12) <!-- P235 -->
+- A member offered help with trademark protection and a search of international databases for 2 or 3 names. State: offered. (chat, 29.12) <!-- T212 R200 -->
 
 ### Possible partners in the roles sheet
 
@@ -104,7 +121,7 @@ None is confirmed. An offer to help is not a commitment. (roles sheet; chat, 27.
 
 The sheet also lists several members' companies (compute, hosting, AI engineering, security, open source and mentoring) as potential partners; their names are not repeated here.
 
-Also named in the chat, not in the sheet: RACAI (structured data), INSAIT (BgGPT). (chat, 28.12) <!-- T155 T106 R139 R164 -->
+Also named in the chat, not in the sheet: RACAI (structured data), INSAIT (BgGPT) (chat, 28.12); ICI Bucharest (HPC access), NVIDIA and Intel (contacts offered), Huawei and Perplexity.ai (suggested) (chat, 29.12). <!-- T155 T106 R139 R164 R216 R215 R211 R194 -->
 
 ## Assumptions to check
 
@@ -122,10 +139,11 @@ Members' claims or guesses, not checked by us.
 - BgGPT is widely used (millions of questions and many downloads). Self-reported by its builder. (chat, 28.12) <!-- AS315 -->
 - A new EuroHPC application would come with a deadline. State: unchallenged. (chat, 28.12) <!-- AS324 -->
 - A European hosting company offers a 10,000 EUR grant to initiatives. State: unchallenged. (chat, 28.12) <!-- AS249 -->
+- Institutions, town halls and banks would be first users and pay per use; the draft names letters of intent as a target. State: a member's funding draft. (chat, 29.12) <!-- AS397 -->
 
 ## Known problems
 
-- A complex, expensive effort with no sponsor or funding model; on the evening of 28.12 a member again named the lack of budget. State: recurring. (chat, 27 to 28.12) <!-- PR3 AS356 -->
+- A complex, expensive effort with no sponsor or funding model; on the evening of 28.12 a member again named the lack of budget. State: recurring; a member's draft funding pitch proposes state funding, not agreed. (chat, 27 to 28.12; funding pitch, 29.12) <!-- PR3 AS356 R197 -->
 - A Romanian-only model may not find clients for long-term costs; business or academic effort is unsettled. State: raised, no decision. (chat, 28.12) <!-- PR45 -->
 - Contact with the OpenLLM-Ro and LLMic teams is not reported, so work may be done twice. State: acknowledged. (chat, 27 to 28.12) <!-- PR9 -->
 - Outsiders cannot yet tell how coherent the initiative is or who stands behind it. State: raised. (chat, 27.12) <!-- PR24 -->
@@ -144,6 +162,7 @@ Descriptions are as given; most links not checked by us.
 - [RO AI Factory](https://ro-aifactory.eu/#about) (chat, 27.12) <!-- R15 -->
 - [EuroHPC access calls](https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-calls_en) and [Fast Lane](https://eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en) (chat, 27.12) <!-- R19 -->
 - [RACAI](https://www.racai.ro/), the Romanian Academy's AI research institute (chat, 28.12) <!-- R164 -->
+- [ICI Bucharest](https://ici.ro), the HPC institute (chat, 29.12) <!-- R216 -->
 - Google for Startups, NVIDIA Inception, hostman.com: suggested programmes and a grant claim; eligibility not checked (chat, 27 to 28.12) <!-- R78 R79 R136 -->
 - A member offered to share the initiative in their network (chat, 27.12) <!-- R56 T43 -->
 
@@ -157,9 +176,9 @@ From the roles sheet (role type Partnerships & communication); none is marked op
 
 ## Where to talk
 
-- Discord by working group: https://discord.gg/kBUnDrbmE9, forum `#g7` and the channel for services, requests and offers. For the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by the group. (chat, 28.12) <!-- R153 T143 P174 -->
-- WhatsApp group: [link in the pinned message]. Roles sheet: [link in the pinned message].
+- Discord by working group: https://discord.gg/kBUnDrbmE9, channel `#g7` (`g7-parteneriate-finantare-comunicare`) and the channel for services, requests and offers. For the whole community, by working group, as its creator said; pinned in the main group. State: in use; not chosen by a group vote. An admin's recap names it for targeted communication, and the main group has been admins-only since 29.12, with other discussion pointed to Discord. (chat, 28 and 29.12) <!-- R153 T143 P174 T192 T231 -->
+- WhatsApp group (admins-only since 29.12): [link in the pinned message]. Roles sheet: [link in the pinned message].
 - First community call: Monday 4 January 2027, 19:00 to 21:00 Romania time (18:00 to 20:00 CET). Sign-up: [link in the pinned message].
 - How to join a group at all: [index](README.md).
 
-(chat, 28.12) <!-- R153 -->
+(chat, 28 and 29.12) <!-- R153 -->
