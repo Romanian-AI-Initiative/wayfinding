@@ -9,7 +9,7 @@ G4 sets how progress is measured, independently of those who train (roles docume
 
 **New here?** [Where to talk](#where-to-talk) · [How to join a group](README.md)
 
-Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time, with a few later items dated where they appear. Everything here is provisional. RAI is in formation. Sources are in brackets.
 
 ## Status
 
@@ -23,6 +23,7 @@ Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI
 - **Tests reported, 28.12 evening:** a member reported exploratory tests of Neurograf: interesting but needs work, rather rigid in expression; results and test configuration documented, to be shared. The same member reported methodology issues in the benchmarks of an OpenLLM-Ro fork, to be clarified before relying on its scores. State: results not shared yet (chat, 28.12). <!-- T170 Q209 Q210 AS348 -->
 - **A published suite (29.12):** a member published, and posted in the group, an evaluation and AI-safety suite for Romanian (Apache 2.0) with 100 probes run 3 times each plus 108 diacritics pairs, and a leaderboard on Hugging Face; not linked here. State: published by one member, not adopted by the group; not checked by us (chat, 29.12). <!-- R212 R213 AS410 T227 -->
 - **An environment being prepared (29.12):** a member said they have been building a local, model-independent environment for inference, testing and evaluation, and intend to open it to the community after an audit; their roadmap says real inference and model performance are not yet validated (chat and document, 29.12). <!-- R129 AS388 P227 T203 -->
+- **A repository in the organisation (29.12):** [`evaluation`](https://github.com/Romanian-AI-Initiative/evaluation), posted in the G4 forum, for reproducible evaluation and native Romanian benchmarks; its project board is not public and is for organisation members (Discord, 29 and 30.12; public GitHub page, checked 30.12).
 
 ## Deliverables
 
