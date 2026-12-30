@@ -11,7 +11,7 @@ This group looks after the shared tools (GitHub, access), security, and the firs
 
 **New here?** [How to help now](#how-to-help-now) · [Where to talk](#where-to-talk)
 
-Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time, with a few later items dated where they appear. Everything here is provisional. RAI is in formation. Sources are in brackets.
 
 ## Status
 
@@ -22,6 +22,8 @@ Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI
 - **Roles open:** inference engineer; security specialist. Other roles have at least one name, mostly still "proposed" (all self-claimed drafts). "Seats needed" is 1 everywhere as a placeholder. (roles sheet, 29.12) <!-- roluri tsv; ghid tsv -->
 - **Who decides (proposed):** in the roles document, G5 answers for and carries out decisions on access, security and repositories. State: proposed; its decision table as a whole is contested. (roles document, 27.12) <!-- R37 P158 AS192 -->
 - **Work a member reported (29.12):** a local, model-independent environment for inference, testing and evaluation, which they said they have been building and intend to open to the community after an audit; their roadmap says real inference and model performance are not yet validated. Claim, not checked by us (chat and document, 29.12). <!-- R129 AS388 T203 -->
+- **A prototype in the organisation (30.12):** [`rai-inference-lab`](https://github.com/Romanian-AI-Initiative/rai-inference-lab), posted in the G5 forum as a G5 prototype, in the thread that presented the prototype on 29.12: a local-first Romanian AI inference interface (MIT); integrating Rai-150M-Base is not done yet (Discord, 29 and 30.12; public GitHub page, checked 30.12).
+- **Project board (30.12):** a backlog of 7 items for the 4 January demo, posted in the G5 forum, unconfirmed and unassigned when posted; it is not public and is for organisation members (Discord, 30.12).
 
 ## Deliverables
 
@@ -75,7 +77,7 @@ Open or partly answered first.
 
 ### Ways of working on GitHub
 
-- [`Romanian-AI-Initiative`](https://github.com/Romanian-AI-Initiative): created 28.12, 13:39 and announced 28.12, 14:41 (Romania time). Described by its creator as RAI's organisation (initiative in formation), a collaborative space open to all: add yourself, then create repositories. Public description: Romanian AI Initiative, in formation. It holds a [`contributors`](https://github.com/Romanian-AI-Initiative/contributors) repository (one file per person, added by pull request). State: in use; not chosen by a group vote. An admin's recap names it for all of the project's code, documentation and repositories, and the organizer reposted that point twice. (chat, 28 and 29.12) <!-- T120 T141 R154 R155 P176 P214 -->
+- [`Romanian-AI-Initiative`](https://github.com/Romanian-AI-Initiative): created 28.12, 13:39 and announced 28.12, 14:41 (Romania time). Described by its creator as RAI's organisation (initiative in formation), a collaborative space open to all: add yourself, then create repositories. Public description: Romanian AI Initiative, in formation. It holds a [`contributors`](https://github.com/Romanian-AI-Initiative/contributors) repository (one file per person, added by pull request). State: in use; not chosen by a group vote. An admin's recap names it for all of the project's code, documentation and repositories, and the organizer reposted that point twice. By 30.12 it had 6 public repositories ([where](../where.md#github-romanian-ai-initiative)). (chat, 28 and 29.12; public GitHub page, checked 30.12) <!-- T120 T141 R154 R155 P176 P214 -->
 - Keep technical proposals, discussions and decisions public on GitHub. State: supported. (committee document; chat, 27.12) <!-- P77 AS270 -->
 - A merge needs an independent review; refusals are explained in public. State: supported. (chat, 27.12) <!-- P81 -->
 - A transparent register of decisions. State: proposed by the organizer and supported; nobody has started it yet. (chat, 28.12) <!-- P153 T121 -->
@@ -170,3 +172,5 @@ Offered in the chat: self-hosting and security experience (chat, 28.12); cloud a
 ## How to help now
 
 For Sprint 01 the organizer encouraged each member to take at least one concrete task, by expertise and availability (chat, 28.12). <!-- P122 Q148 --> The demonstrator's proposer asked to work with G4 on evaluation and with G1/G2 on future models and data sets (chat, 28.12). <!-- P117 Q152 -->
+
+The organizer's posts of 30.12: write "vreau sa ajut" (I want to help) in the department on Discord, after which, the post says, a lead (self-proposed) gives a small task of 1 to 2 hours; and, in a first contribution challenge until 4 January (things under an hour), open to anyone: try [Rai-150M-Base in the browser](https://huggingface.co/spaces/rai-llm/rai-chat) and post an example where it errs, or post an idea, a bug or a question, then reply in the thread (Discord, 30.12).

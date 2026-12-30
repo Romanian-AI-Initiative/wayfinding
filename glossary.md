@@ -53,7 +53,7 @@ The **framework groups G1 to G7** are used by the roles document, the organizer'
 
 - **Organizer**: in this map, one of the two people who started the initiative, who posted the framework and the vision statements; on 29.12 they said they had only lit the spark and asked for someone to lead further. (chat, 29.12) <!-- P222 -->
 - **Admin**: a member who manages the main WhatsApp group; since 29.12 only admins can send messages there. (chat, 29.12) <!-- T231 -->
-- **Recap ("mini guide")**: an admin's note for new members: what RAI is, ground rules, the roles sheet, the Discord, the 4 January meeting, Leads and the GitHub organisation. Posted three times, on 28 and 29.12. (chat, 28 and 29.12) <!-- T192 -->
+- **Recap ("mini guide")**: an admin's note for new members: what RAI is, ground rules, the roles sheet, the Discord, the 4 January meeting, Leads and the GitHub organisation. Posted three times, on 28 and 29.12, and again on 30.12 with a [sign-up form](where.md#main-whatsapp-group) in place of the roles sheet. (chat, 28 to 30.12) <!-- T192 T276 -->
 - **Lead (per area)**: in an admin's recap, each development area and fundraising has a Lead, to be voted on merit; none is confirmed (an admin, 29.12). Names listed as Lead are self-proposed. (chat, 28 and 29.12) <!-- P213 Q242 -->
 - **Town hall**: a meeting open to the whole community. The first is on 4 January; the Discord by working group (invite kBUnDrbmE9) has a voice channel with this name. (chat, 28.12) <!-- R153 -->
 - **Sprint**: a short, fixed period with a goal. Sprint 01, "Foundation Week", runs 28 December to 4 January. (chat, 28.12) <!-- P122 -->

@@ -1,8 +1,8 @@
 # Timeline
 
-All times are **Romania time**. Some other pages date chat sources by the chat export, an hour behind, so messages sent just after midnight Romania time on 28 December can show there as 27.12. Covers 27.12.2026 to 29.12.2026, 19:54, then planned dates. The initiative is in formation: an announcement or a plan is not a community decision.
+All times are **Romania time**. Some other pages date chat sources by the chat export, an hour behind, so messages sent just after midnight Romania time on 28 December can show there as 27.12. Covers 27.12.2026 to 29.12.2026, 19:54, a few items from 30.12, then planned dates. The initiative is in formation: an announcement or a plan is not a community decision.
 
-Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december) · [29 December](#tuesday-29-december) · [Planned dates](#planned-dates) · [Model sizes](#model-sizes-and-dates-all-proposed-none-decided)
+Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december) · [29 December](#tuesday-29-december) · [30 December](#wednesday-30-december) · [Planned dates](#planned-dates) · [Model sizes](#model-sizes-and-dates-all-proposed-none-decided)
 
 ## Sunday 27 December
 
@@ -125,6 +125,14 @@ Jump to: [27 December](#sunday-27-december) · [28 December](#monday-28-december
 | 17:20 to 17:23 | A member of the interim technical committee asks to move a discussion to the specialised Discord group; the organizer says the main group will soon be read-only | (chat, 29.12) <!-- P226 Q255 --> |
 | 18:10 to 18:11 | An admin sets the main group so only admins can send messages, and gives the reason | (chat, 29.12) <!-- T231 --> |
 | 18:12 | An admin's recap is posted again | (chat, 29.12) <!-- T192 --> |
+
+## Wednesday 30 December
+
+| Time | What happened | Source |
+| --- | --- | --- |
+| 14:54 | An admin's recap is posted again, with a sign-up form in point 1 in place of the roles sheet link ([where](where.md#main-whatsapp-group)) | (chat, 30.12) <!-- T276 R291 --> |
+| 14:59 | The organizer announces on Discord the first public RAI model, [Rai-150M-Base](https://huggingface.co/rai-llm/rai-150m-base), made by a member: a base model (it continues text, not chat yet), trained on 3B tokens, Apache 2.0, with a [preview that runs in the browser](https://huggingface.co/spaces/rai-llm/rai-chat) | (Discord, 30.12; Hugging Face, checked 30.12) |
+| 16:23 | The organizer posts first results of a Discord poll on what best defines the project ("Brand Discovery", 115 votes, up to two choices each): developing a performant Romanian AI model (21%), Romanian innovation with global relevance (16%), research and excellence (12%), AI applications with social impact (12%), open source models and tools (10%), autonomy and own technological infrastructure (9%). A poll, not a decision | (chat, 30.12) <!-- R292 AS459 --> |
 
 ## Planned dates
 

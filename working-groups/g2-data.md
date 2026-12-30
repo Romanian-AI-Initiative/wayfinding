@@ -9,7 +9,7 @@ G2 collects, cleans and deduplicates Romanian text and builds the tokenizer (rol
 
 **New here?** [How to help now](#how-to-help-now) · [Where to talk](#where-to-talk)
 
-Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI is in formation. Sources are in brackets.
+Draft, as of 29.12.2026, 19:54 Romania time, with a few later items dated where they appear. Everything here is provisional. RAI is in formation. Sources are in brackets.
 
 ## Status
 
@@ -18,12 +18,14 @@ Draft, as of 29.12.2026, 19:54 Romania time. Everything here is provisional. RAI
 - **Interim coordinators and leads:** the framework of 28.12 proposed choosing interim coordinators on 29.12, and none was chosen in the chat by then. An admin's recap says each development area and fundraising needs a Lead, to be voted on merit, and that own initiative often wins; on 29.12 an admin said no leads are confirmed yet. A later agenda proposal lists coordinators for 4 January (framework, 28.12; chat, 28 and 29.12). <!-- P147 T116 T124 P181 T147 P213 Q242 AS375 T193 -->
 - **Who decides (proposed):** in the roles document, G2 answers for and carries out accepting a dataset; G1, G4 and G6 are consulted. State: proposed; the decision table as a whole is contested (roles document, 27.12). <!-- R37 P158 -->
 - **Roles in the sheet:** data and tokenizer engineer, NLP specialist (also under department 05), language specialist, computational linguist. Most active allocations are marked "proposed", with one "confirmed" and one "to be confirmed" (all self-claimed drafts) (roles sheet, 29.12).
-- **Work members reported or published (29.12),** claims, not checked by us: <!-- T145 -->
+- **Work members reported or published (29 and 30.12),** claims, not checked by us: <!-- T145 -->
   - a [tokenizer comparison demo](https://huggingface.co/spaces/rai-llm/rai-tokenizer-demo) on Hugging Face, which compares Romanian tokenizers and shows token counts; <!-- R191 -->
   - a member's repository, posted in the group, whose description calls it a Romanian LLM data pipeline, tokenizer, training and evaluation; the member said they had trained a BPE tokenizer from scratch; <!-- R116 Q249 -->
   - tokenizer experiments another member posted in the group; <!-- R212 AS410 -->
   - a SuperBPE tokenizer a member trained on an RTX 3090, starting from an existing one; <!-- R206 -->
-  - a prototype SFT dataset quality toolkit (v0.1.1, 46 automated tests passing, a separate technical check still to come, per its author), which checks structure, exact duplicates, Unicode and diacritics, and overlap between training and evaluation data; its author said they intend to prepare a dedicated repository, `sft-quality-toolkit`, in the organisation. <!-- R201 AS399 T214 Q241 -->
+  - a prototype SFT dataset quality toolkit (v0.1.1, 46 automated tests passing, a separate technical check still to come, per its author), which checks structure, exact duplicates, Unicode and diacritics, and overlap between training and evaluation data; its author said they intended to prepare a dedicated repository in the organisation, and it is now public there: [`sft-quality-toolkit`](https://github.com/Romanian-AI-Initiative/sft-quality-toolkit) (created 29.12, posted in the G2 forum), described as a collaborative preview, not an adopted standard, with licence terms pending and an open issue proposing a schema and review criteria (Discord, 29 and 30.12; public GitHub page, checked 30.12); <!-- R201 AS399 T214 Q241 -->
+  - a shared test corpus and harness to compare tokenizers, [`tokenizer-bakeoff`](https://github.com/Romanian-AI-Initiative/tokenizer-bakeoff) (Apache 2.0, created 30.12), posted in the G2 forum as scaffolding in progress; no results yet (Discord, 30.12; public GitHub page, checked 30.12);
+  - [Rai-150M-Base](https://huggingface.co/rai-llm/rai-150m-base) (Apache 2.0), a base model a member trained on 3B tokens, with a [browser preview](https://huggingface.co/spaces/rai-llm/rai-chat); a member explained it is an experiment model to test the tokenizer, not the final product (Discord, 30.12; Hugging Face, checked 30.12).
 - **Open roles:** none among this department's four roles in the sheet. The sheet counts 1 needed place for every role, as a placeholder, so this does not mean the group is full (roles sheet, 29.12).
 
 ## Deliverables
@@ -168,3 +170,4 @@ Members' descriptions; licences mostly unchecked.
 - Take part in the SFT pilot if it goes ahead: a short writing guide first, then 20 hand-written examples per person, with no text copied from AI (chat, 28.12; proposed; the organizer listed the SFT pilot under G6 in Sprint 01). <!-- P100 P101 T78 -->
 - Test a tokenizer on Romanian (roles document, 27.12; proposed). <!-- T133 -->
 - The proposed open register of data sources is looking for one person for data and one for legal matters (chat, 29.12). <!-- Q233 T196 -->
+- The organizer's posts of 30.12: write "vreau sa ajut" (I want to help) in the department on Discord, after which, the post says, a lead (self-proposed) gives a small task of 1 to 2 hours; and, in a first contribution challenge until 4 January for things under an hour, add a Romanian text source with its licence or write 3 question-answer pairs for the SFT set, then reply in the thread (Discord, 30.12).
